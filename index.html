@@ -1,0 +1,1652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Haji Musa “Daddy” Reminders: 100 Qur'anic Instructions &amp; Islamic Adab</title>
+<meta name="description" content="El Haji Musa “Daddy” Reminders: 100 direct instructions from the Qur'an and the adab of the Prophet ﷺ, mapped across the mushaf, each linked to its source, with daily tools to live them.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Literata:opsz,wght@7..72,400;7..72,600&family=IBM+Plex+Sans+Condensed:wght@400;500;600&display=swap">
+<style>
+*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}body{margin:0}[hidden]{display:none!important}
+
+/* Layout: a single reading column; a 114-bar "spine" strip above, then the list in the chosen order */
+:root{
+  --bg:#f5f7f8; --panel:#ffffff; --ink:#18242c; --muted:#5b6b76; --line:#d9e1e6;
+  --mecca:#1f4f8f; --mecca-soft:#e3ecf7; --medina:#b5761a; --medina-soft:#f8ecd8; --accent:#1f4f8f;
+  --display:"Literata",Georgia,serif; --body:"Literata",Georgia,serif;
+  --label:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif; --arabic:"Amiri","Traditional Arabic",serif;
+}
+
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f161b; --panel:#162028; --ink:#e4ebef; --muted:#97a7b2; --line:#2a3741;
+  --mecca:#7fa9e3; --mecca-soft:#1b2c42; --medina:#e2a856; --medina-soft:#3a2a12; --accent:#7fa9e3; color-scheme:dark}
+}
+
+:root[data-theme="dark"]{
+  --bg:#0f161b; --panel:#162028; --ink:#e4ebef; --muted:#97a7b2; --line:#2a3741;
+  --mecca:#7fa9e3; --mecca-soft:#1b2c42; --medina:#e2a856; --medina-soft:#3a2a12; --accent:#7fa9e3; color-scheme:dark}
+
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55}
+
+.wrap{max-width:1080px;margin:0 auto;padding-block:28px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+h1{font-family:var(--display);font-weight:600;font-size:clamp(28px,5vw,40px);margin:0 0 6px;text-wrap:balance}
+
+.lede a{color:var(--accent)}
+
+.lede{color:var(--muted);max-width:68ch;margin:0 0 20px}
+
+.eyebrow{font-family:var(--label);text-transform:uppercase;letter-spacing:.08em;font-size:12px;color:var(--muted)}
+
+.controls{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:18px 0}
+
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}
+
+.seg button{font-family:var(--label);font-size:14px;border:0;background:transparent;color:var(--ink);padding:8px 14px;cursor:pointer}
+
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
+
+.seg button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+
+.legend{display:flex;gap:14px;font-family:var(--label);font-size:13px;color:var(--muted)}
+
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+
+.spine-box{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 14px 10px;overflow-x:auto}
+
+.spine{display:flex;align-items:flex-end;gap:1px;height:90px;min-width:560px}
+
+.spine i{flex:1;border-radius:1px 1px 0 0;min-width:3px}
+
+.spine-top{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:12px;min-width:0}
+
+.spine-groups{display:flex;gap:1px;min-width:560px;margin-top:3px}
+
+.spine-groups span{border-top:2px solid var(--ink);font-family:var(--label);font-size:11.5px;color:var(--muted);text-align:center;padding-top:2px;white-space:nowrap;overflow:hidden;margin:0 1px}
+
+.spine-groups span.k-run{border-top-color:var(--mecca)}
+
+.spine-groups span.d-run{border-top-color:var(--medina)}
+
+.spine-cap{display:flex;justify-content:space-between;font-family:var(--label);font-size:12px;color:var(--muted);margin-top:6px;min-width:560px}
+
+.note{font-size:14px;color:var(--muted);margin:10px 2px 0;max-width:72ch}
+
+.group{margin-top:34px}
+
+.ghead{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:8px}
+
+.ghead h2{font-family:var(--display);font-weight:600;font-size:22px;margin:0}
+
+.ghead .theme{color:var(--muted);font-size:15px}
+
+.pair{border-left:3px solid var(--line);margin:8px 0;padding-left:10px;border-radius:0}
+
+.pair-lab{font-family:var(--label);font-size:12px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin:2px 0}
+
+.row{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:4px 12px;align-items:baseline;padding:8px 0;border-bottom:1px solid var(--line)}
+
+.num{font-family:var(--label);font-variant-numeric:tabular-nums;font-size:15px;font-weight:600;color:var(--muted)}
+
+.name{min-width:0}
+
+.name b{font-weight:600}
+
+.ar{font-family:var(--arabic);font-size:19px;margin-left:8px}
+
+.mean{color:var(--muted);font-size:14px}
+
+.th{font-size:14.5px;color:var(--ink);opacity:.9;margin-top:2px}
+
+.meta{display:flex;flex-direction:column;align-items:flex-end;gap:3px;font-family:var(--label);font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+
+.chip{font-family:var(--label);font-size:12px;font-weight:500;padding:1px 8px;border-radius:999px}
+
+.chip.k{background:var(--mecca-soft);color:var(--mecca)}
+
+.chip.d{background:var(--medina-soft);color:var(--medina)}
+
+.disp{border-bottom:1px dotted var(--muted);cursor:help}
+
+.period{margin-top:30px}
+
+.sect{margin-top:36px}
+
+.sect h2{font-family:var(--display);font-weight:600;font-size:24px;margin:2px 0 6px;text-wrap:balance}
+
+.sect>p{color:var(--muted);max-width:70ch;margin:0 0 14px}
+
+.blocks{display:flex;flex-direction:column;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+
+.blk{display:grid;grid-template-columns:132px minmax(0,1fr);gap:4px 14px;align-items:center}
+
+.blk-l{font-family:var(--label);font-size:13px;color:var(--muted);line-height:1.3}
+
+.blk-l b{color:var(--ink);font-size:15px;font-weight:600}
+
+.bar{display:flex;gap:2px;height:30px;min-width:0}
+
+.seg-k,.seg-d,.seg-x{display:flex;align-items:center;justify-content:center;font-family:var(--label);font-size:12px;font-weight:500;min-width:40px;border-radius:3px;white-space:nowrap;overflow:hidden}
+
+.seg-k{background:var(--mecca);color:var(--bg)}
+
+.seg-d{background:var(--medina);color:var(--bg)}
+
+.seg-x{background:var(--mecca-soft);color:var(--mecca);border:1px dashed var(--mecca)}
+
+.bar button{border:0;cursor:pointer;padding:0 6px;transition:transform .12s, box-shadow .12s}
+
+.bar button:hover{transform:translateY(-2px)}
+
+.bar button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+.bar button[aria-pressed="true"]{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink)}
+
+@media (prefers-reduced-motion:reduce){.bar button{transition:none}
+.bar button:hover{transform:none}
+}
+
+.detail{margin-top:14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+
+.detail[data-t="k"]{border-top:4px solid var(--mecca)}
+
+.detail[data-t="d"],.detail[data-t="x"]{border-top:4px solid var(--medina)}
+
+.detail[data-t="x"]{border-top-color:var(--mecca)}
+
+.detail h3{font-family:var(--display);font-weight:600;font-size:19px;margin:4px 0 4px}
+
+.detail .frame{color:var(--muted);margin:0 0 10px;max-width:70ch}
+
+.ex{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+
+.ex li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;align-items:baseline}
+
+.ref{font-family:var(--label);font-weight:600;font-size:13px;font-variant-numeric:tabular-nums;color:var(--accent)}
+
+.ex b{font-weight:600}
+
+.contrast{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+
+.cc{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+
+.cc.k{border-top:4px solid var(--mecca)}
+
+.cc.d{border-top:4px solid var(--medina)}
+
+.cc h3{font-family:var(--display);font-weight:600;font-size:20px;margin:2px 0 2px}
+
+.cc .when{font-family:var(--label);font-size:13px;color:var(--muted)}
+
+.cc dl{margin:12px 0 0;display:grid;grid-template-columns:96px minmax(0,1fr);gap:6px 10px;font-size:14.5px}
+
+.cc dt{font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding-top:2px}
+
+.cc dd{margin:0}
+
+.cc.k h3{color:var(--mecca)}
+ .cc.d h3{color:var(--medina)}
+
+.blk-t{grid-column:2;font-size:14px;color:var(--muted);margin-top:-2px}
+
+.flow{display:flex;justify-content:space-between;font-family:var(--label);font-size:12px;color:var(--muted);margin-left:146px}
+
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+
+.lk{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+
+.lk-h{font-family:var(--label);font-size:13px;font-weight:600;color:var(--accent);letter-spacing:.03em}
+
+.lk-q{font-size:14.5px;margin:6px 0 0}
+
+.lk-q span{display:block;color:var(--muted);font-family:var(--label);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em}
+
+.lk-n{font-size:14px;color:var(--muted);margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+
+.conn{font-size:13.5px;color:var(--accent);padding:6px 0 6px 56px;border-bottom:1px solid var(--line);background:var(--mecca-soft)}
+
+.conn b{font-family:var(--label);font-weight:600}
+
+.pair-note{font-size:14px;color:var(--muted);font-style:italic;margin:0 0 2px}
+
+@media (max-width:520px){.blk{grid-template-columns:1fr}
+.blk-t{grid-column:1}
+.flow{margin-left:0}
+.conn{padding-left:8px}
+}
+
+[data-src]{position:relative;cursor:help}
+
+[data-src]:focus{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+.src-dot{display:inline-flex;align-items:center;justify-content:center;width:15px;height:15px;margin-left:7px;border-radius:50%;border:1px solid var(--muted);color:var(--muted);font-family:var(--label);font-size:10px;font-weight:600;vertical-align:3px;font-style:normal}
+
+[data-src]:hover>.src-dot,[data-src]:focus>.src-dot{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+.srcpop{position:absolute;left:0;top:100%;z-index:30;display:none;width:min(360px,calc(100vw - 40px));margin-top:2px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-family:var(--label);font-size:13px;font-weight:400;font-style:normal;line-height:1.45;color:var(--ink);text-transform:none;letter-spacing:0;text-align:left;box-shadow:0 8px 24px color-mix(in srgb,var(--ink) 18%,transparent)}
+
+.srcpop b{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:4px}
+
+.srcpop ul{margin:0;padding-left:16px}
+
+.srcpop li{margin:3px 0}
+
+.srcpop a{color:var(--accent)}
+
+[data-src]:hover>.srcpop,[data-src]:focus>.srcpop,[data-src]:focus-within>.srcpop{display:block}
+
+a.ref{text-decoration:none}
+
+a.ref:hover{text-decoration:underline}
+
+.jump{font-family:var(--label);font-size:14px;color:var(--accent);font-weight:500}
+
+.toolbar{position:sticky;top:calc(env(safe-area-inset-top,0px) + var(--navh));z-index:15;display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px;margin-top:8px}
+
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:16;background:var(--bg)}
+
+.tgroup{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+
+.tlab{font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+
+.cnt{font-variant-numeric:tabular-nums;opacity:.7;margin-left:3px}
+
+.tstat{font-family:var(--label);font-size:13px;color:var(--muted)}
+
+#list-sect{scroll-margin-top:12px}
+
+.type-intro{color:var(--muted);font-size:14.5px;margin:-2px 0 8px;max-width:70ch}
+
+footer{margin-top:44px;font-size:14px;color:var(--muted);max-width:72ch}
+
+.mast{text-align:center;padding-block:clamp(22px,4vw,40px) clamp(18px,3vw,28px);border-bottom:1px solid var(--line)}
+
+.ar-b{font-family:var(--arabic);font-size:clamp(28px,5vw,40px);line-height:1.5;color:var(--accent);margin:0}
+
+.mast-bism-en{font-family:var(--label);font-size:13px;letter-spacing:.04em;color:var(--muted);margin:2px 0 14px}
+
+.mast h1{margin:0 0 16px}
+
+.mast-duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 32px;max-width:820px;margin:0 auto}
+
+.mast-duas p{margin:0;display:flex;flex-direction:column;align-items:center;gap:2px;min-width:0}
+
+.ar-d{font-family:var(--arabic);font-size:clamp(20px,3.2vw,24px);line-height:1.6}
+
+.d-en{font-size:15px}
+
+.mast-duas .ref{font-family:var(--label);font-size:12px;color:var(--muted)}
+
+.mast-note{font-size:14.5px;color:var(--muted);font-style:italic;border-left:3px solid var(--line);padding-left:12px;border-radius:0}
+
+.sect>p a{color:var(--accent)}
+
+#orders-sect .spine-box{margin-top:6px}
+
+.brief-h{font-family:var(--display);font-weight:600;font-size:22px;margin:22px 0 10px}
+
+.brief{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+
+.bcard{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;color:var(--ink);text-decoration:none;min-width:0;transition:border-color .12s}
+
+.bcard:hover,.bcard:focus-visible{border-color:var(--accent);outline:none}
+
+.b-n{font-family:var(--display);font-weight:600;font-size:17px;color:var(--accent)}
+
+.b-n::after{content:" →";font-family:var(--label);font-size:14px}
+
+.b-what{font-size:14.5px}
+
+.b-why,.b-ex{font-size:14px;color:var(--muted)}
+
+.b-why b,.b-ex b{display:block;font-family:var(--label);font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--ink);font-weight:600}
+
+.about-ex{font-size:14.5px;color:var(--muted);max-width:72ch;margin:14px 0 0}
+
+@media (prefers-reduced-motion:reduce){.bcard{transition:none}
+}
+
+.preface{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:clamp(18px,4vw,32px);margin-bottom:28px;text-align:center}
+
+.preface .bism{font-family:var(--arabic);font-size:clamp(26px,5vw,36px);line-height:1.6;margin:0}
+
+.preface .bism-en{color:var(--muted);font-size:15px;margin:2px 0 18px}
+
+.duas{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:0 auto 20px;max-width:760px}
+
+.dua{border-top:2px solid var(--accent);padding-top:10px}
+
+.dua .d-ar{font-family:var(--arabic);font-size:clamp(20px,3.4vw,24px);line-height:1.7;margin:0}
+
+.dua .d-en{font-size:15px;margin:2px 0 0}
+
+.dua .d-ref{font-family:var(--label);font-size:12px;color:var(--muted)}
+
+.preface .note-body{max-width:64ch;margin:0 auto;text-align:left;font-size:16px}
+
+.preface .note-body p{margin:0 0 10px}
+
+.preface .note-body p:last-child{margin-bottom:0}
+
+:root{--navh:46px}
+
+.topnav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line);margin:0 calc(-1 * max(16px,env(safe-area-inset-left,0px)));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+.topnav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;height:var(--navh);align-items:center;overflow-x:auto;scrollbar-width:none}
+
+.topnav ul::-webkit-scrollbar{display:none}
+
+.topnav a{display:block;font-family:var(--label);font-size:13.5px;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;white-space:nowrap}
+
+.topnav a:hover{color:var(--ink);background:var(--mecca-soft)}
+
+.topnav a[aria-current="true"]{color:var(--bg);background:var(--accent)}
+
+.topnav a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+
+.sect,#overview{scroll-margin-top:calc(var(--navh) + 16px)}
+
+#list-sect{scroll-margin-top:calc(var(--navh) + 16px)}
+
+.anchor{font-family:var(--label);font-size:.7em;font-weight:500;color:var(--muted);text-decoration:none;margin-left:8px;opacity:.55}
+
+.anchor:hover,.anchor:focus-visible{opacity:1;color:var(--accent)}
+
+.copied{font-family:var(--label);font-size:12px;color:var(--accent);margin-left:6px}
+
+@media (min-width:1500px){.wrap{zoom:1.12}
+}
+
+@media (min-width:1900px){.wrap{zoom:1.25}
+}
+
+@media (min-width:2500px){.wrap{zoom:1.5}
+}
+
+@media (max-width:380px){body{font-size:15px}
+h1{font-size:26px}
+.sect h2{font-size:21px}
+}
+
+.fat{display:grid;grid-template-columns:110px minmax(0,1fr);gap:0 14px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+
+.fat-band{grid-column:1;font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);border-right:3px solid var(--line);padding:10px 10px 10px 0;display:flex;align-items:center;justify-content:flex-end;text-align:right}
+
+.fat-band.a{border-right-color:var(--mecca);color:var(--mecca)}
+
+.fat-band.b{border-right-color:var(--ink);color:var(--ink)}
+
+.fat-band.c{border-right-color:var(--medina);color:var(--medina)}
+
+.fat-steps{grid-column:2;display:flex;flex-direction:column}
+
+.stage{padding:10px 0;border-bottom:1px solid var(--line);min-width:0}
+
+.stage:last-child{border-bottom:0}
+
+.stage .st-h{font-family:var(--label);font-size:12px;color:var(--muted);letter-spacing:.04em}
+
+.stage .st-v{font-size:16px;margin:2px 0}
+
+.stage .st-v .ar{font-size:20px;margin-left:0;margin-right:8px}
+
+.stage .st-r{font-size:14.5px;color:var(--accent)}
+
+.stage .st-r::before{content:"Allah replies: ";font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+
+.answer{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px}
+
+.ans{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-width:0}
+
+.ans .eyebrow{display:block;margin-bottom:4px}
+
+.ans.hi{border:2px solid var(--accent)}
+
+.ring{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;overflow-x:auto}
+
+.ring button{display:flex;justify-content:space-between;gap:12px;align-items:center;border:1px solid var(--line);background:var(--mecca-soft);color:var(--ink);font-family:var(--label);font-size:14px;padding:8px 14px;border-radius:6px;cursor:pointer;text-align:left;min-width:0;transition:background .12s,border-color .12s}
+
+.ring button .rv{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12.5px;white-space:nowrap}
+
+.ring button.ctr{background:var(--medina-soft);border-color:var(--medina);font-weight:600}
+
+.ring button.on{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+
+.ring button.on .rv{color:var(--bg)}
+
+.ring button.ctr.on{background:var(--medina);border-color:var(--medina)}
+
+.ring button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+@media (prefers-reduced-motion:reduce){.ring button{transition:none}
+}
+
+.rdetail{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin-top:12px}
+
+.rcard{background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:14px 16px;min-width:0}
+
+.rcard.ctr{border-top-color:var(--medina)}
+
+.rcard h3{font-family:var(--display);font-weight:600;font-size:18px;margin:2px 0 6px}
+
+.rlink{grid-column:1/-1;background:var(--mecca-soft);border-radius:10px;padding:12px 16px;font-size:15px}
+
+.rlink b{font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--accent);display:block;margin-bottom:2px}
+
+@media (max-width:520px){.fat{grid-template-columns:1fr}
+.fat-band{grid-column:1;justify-content:flex-start;text-align:left;border-right:0;border-bottom:3px solid var(--line);padding:6px 0}
+.fat-band.a{border-bottom-color:var(--mecca)}
+.fat-band.b{border-bottom-color:var(--ink)}
+.fat-band.c{border-bottom-color:var(--medina)}
+.fat-steps{grid-column:1}
+}
+
+@media (max-width:520px){.row{grid-template-columns:36px minmax(0,1fr)}
+.meta{grid-column:2;flex-direction:row;align-items:center;justify-content:flex-start}
+}
+
+
+/* Unified scale: h1 page title, h2 section, h3 card/group, labels; every section = part label, heading, intro, content */
+:root{--fs-h1:clamp(34px,4.4vw,48px);--fs-h2:clamp(25px,2.8vw,31px);--fs-h3:19px;--fs-body:16px;--fs-small:14.5px;--fs-label:12px;--sect-gap:clamp(48px,6vw,76px)}
+
+h1,.sect h2,.ghead h3,.cc h3,.detail h3,.rcard h3,.lk-h{text-wrap:balance}
+
+.mast h1{font-family:var(--display);font-weight:600;font-size:var(--fs-h1);letter-spacing:-.01em;line-height:1.1}
+
+.sect{margin-top:var(--sect-gap);padding-top:clamp(24px,3vw,34px);border-top:1px solid var(--line)}
+
+#overview{margin-top:clamp(28px,4vw,44px);border-top:0;padding-top:0}
+
+.sect>.eyebrow{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:0 0 8px}
+
+.part{font-weight:600;color:var(--bg);background:var(--accent);padding:2px 8px;border-radius:4px;letter-spacing:.06em}
+
+.sect>h2{font-family:var(--display);font-weight:600;font-size:var(--fs-h2);line-height:1.18;letter-spacing:-.005em;margin:0 0 10px}
+
+.sect>p{font-size:var(--fs-body);color:var(--muted);max-width:68ch;margin:0 0 18px;line-height:1.6}
+
+.sect>p:last-child{margin-bottom:0}
+
+#overview>p{color:var(--ink)}
+
+#overview>p.mast-note{color:var(--muted);font-size:var(--fs-small)}
+
+.ghead{border-bottom:1.5px solid var(--ink);padding-bottom:6px;margin-bottom:10px}
+
+.ghead h3{font-family:var(--display);font-weight:600;font-size:var(--fs-h3);margin:0;line-height:1.3}
+
+.group{margin-top:28px}
+
+.cc h3,.detail h3,.rcard h3{font-family:var(--display);font-weight:600;font-size:var(--fs-h3);line-height:1.3}
+
+.lk-h{font-size:13.5px}
+
+.eyebrow{font-size:var(--fs-label)}
+
+.blocks,.ring,.fat,.spine-box,.contrast,.links,.answer,.rdetail{margin-top:4px}
+
+.list-wrap .toolbar{margin-top:18px}
+
+@media (max-width:520px){.sect>h2{font-size:24px}
+.mast h1{font-size:32px}
+}
+
+
+/* Masthead band: full-bleed deep blue; overview spans the page in two columns */
+:root{--hero-bg:#0f2b4c;--hero-ink:#f3f6fa;--hero-muted:#b9c7d8;--hero-gold:#e6b866;--hero-line:rgba(255,255,255,.16)}
+
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--hero-bg:#0b1f38;--hero-line:rgba(255,255,255,.12)}
+}
+
+:root[data-theme="dark"]{--hero-bg:#0b1f38;--hero-line:rgba(255,255,255,.12)}
+
+html,body{overflow-x:clip}
+
+.mast{position:relative;isolation:isolate;text-align:center;color:var(--hero-ink);border-bottom:0;padding-block:clamp(26px,4vw,44px) clamp(24px,3.4vw,38px)}
+
+.mast::before{content:"";position:absolute;inset:0 calc(50% - 50vw);background:var(--hero-bg);z-index:-1}
+
+.mast-in{max-width:880px;margin:0 auto}
+
+.mast .ar-b{color:var(--hero-gold);font-size:clamp(28px,4.6vw,38px);margin:0}
+
+.mast .mast-bism-en{color:var(--hero-muted);margin:0 0 14px}
+
+.mast h1{color:var(--hero-ink);margin:0 0 6px}
+
+.mast-sub{color:var(--hero-muted);font-size:clamp(15px,1.6vw,17px);margin:0 auto 20px;max-width:56ch}
+
+.mast-duas{border-top:1px solid var(--hero-line);padding-top:16px;gap:10px 40px}
+
+.mast .ar-d{color:var(--hero-ink)}
+
+.mast .d-en{color:var(--hero-muted);font-size:14.5px}
+
+.mast .mast-duas .ref{color:var(--hero-gold)}
+
+.topnav{margin-bottom:0}
+
+#overview{margin-top:clamp(26px,3.4vw,40px)}
+
+.ov-grid{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:clamp(18px,3vw,40px);align-items:start}
+
+.ov-main>p{color:var(--ink);margin:0 0 14px;max-width:none;line-height:1.6}
+
+.ov-parts{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+
+.ov-parts a{display:flex;align-items:center;gap:10px;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:9px 12px;color:var(--ink);text-decoration:none;font-family:var(--label);font-size:14px;font-weight:500;transition:border-color .12s}
+
+.ov-parts a:hover,.ov-parts a:focus-visible{border-color:var(--accent);outline:none}
+
+.ov-parts .part{font-size:11px;flex:none}
+
+.ov-ex{font-size:var(--fs-small)!important;color:var(--muted)!important}
+
+.ov-note{background:var(--mecca-soft);border-radius:10px;padding:16px 18px}
+
+.ov-note p{font-size:var(--fs-small);color:var(--ink);margin:6px 0 0;line-height:1.55}
+
+.ov-note .eyebrow{color:var(--accent);font-weight:600}
+
+@media (max-width:820px){.ov-grid{grid-template-columns:1fr}
+}
+
+@media (prefers-reduced-motion:reduce){.ov-parts a{transition:none}
+}
+
+.wrap{padding-block-start:0}
+
+.mast .ar-b{line-height:1.8}
+
+.mast .mast-bism-en{margin-top:6px}
+
+
+.kursi{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin-top:4px}
+
+.kursi button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:6px 14px;border:1px solid var(--line);background:var(--mecca-soft);color:var(--ink);padding:8px 14px;border-radius:6px;cursor:pointer;text-align:left;min-width:0;transition:background .12s,border-color .12s}
+
+.kursi .k-tag{font-family:var(--label);font-weight:600;font-size:13px;color:var(--accent);min-width:22px}
+
+.kursi .k-en{font-size:14.5px;min-width:0}
+
+.kursi .k-ar{font-family:var(--arabic);font-size:clamp(18px,2.4vw,22px);line-height:1.6;text-align:right}
+
+.kursi button.ctr{background:var(--medina-soft);border-color:var(--medina)}
+
+.kursi button.ctr .k-tag{color:var(--medina)}
+
+.kursi button.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+
+.kursi button.on .k-tag{color:var(--bg)}
+
+.kursi button.ctr.on{background:var(--medina);border-color:var(--medina)}
+
+.kursi button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+.kdetail{margin-top:12px;background:var(--panel);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:14px 18px}
+
+.kdetail h3{font-family:var(--display);font-weight:600;font-size:var(--fs-h3);margin:2px 0 10px}
+
+.k-pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px 24px}
+
+.k-pair .k-ar{font-family:var(--arabic);font-size:clamp(22px,3vw,27px);line-height:1.7;margin:0;text-align:right}
+
+.k-pair .k-en{margin:2px 0 0;font-size:15px}
+
+.k-why{margin:12px 0 0;color:var(--muted);font-size:var(--fs-small);max-width:72ch}
+
+@media (max-width:600px){.kursi button{grid-template-columns:auto minmax(0,1fr)}
+.kursi .k-ar{grid-column:1/-1}
+}
+
+@media (prefers-reduced-motion:reduce){.kursi button{transition:none}
+}
+
+.kursi button{font-family:var(--body)}
+
+
+
+/* ===================== Reminders additions ===================== */
+.seg{max-width:100%;overflow-x:auto;scrollbar-width:none}.seg::-webkit-scrollbar{display:none}.seg button{white-space:nowrap;flex:none}
+.topnav{display:flex;align-items:center;gap:8px}
+.topnav ul{flex:1;min-width:0}
+.themebtn{flex:none;font-family:var(--label);font-size:13px;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:6px;padding:5px 10px;cursor:pointer}
+.themebtn:hover{color:var(--ink);border-color:var(--accent)}
+.btn{font-family:var(--label);font-size:13.5px;font-weight:500;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:7px 12px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px;line-height:1.2}
+.btn:hover{border-color:var(--accent)}
+.btn.pri{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.sm{padding:4px 9px;font-size:12.5px;border-radius:6px}
+.btn.on{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.btn.star.on{background:var(--medina);border-color:var(--medina)}
+.btn:disabled{opacity:.5;cursor:default}
+.flex{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;min-width:0}
+.card.k{border-top:4px solid var(--mecca)}.card.d{border-top:4px solid var(--medina)}
+.card h3{font-family:var(--display);font-weight:600;font-size:var(--fs-h3);margin:2px 0 6px;line-height:1.3}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;align-items:start}
+.lab{font-family:var(--label);font-size:12px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.mut{color:var(--muted)}.small{font-size:var(--fs-small)}
+input[type=search],select,textarea{font-family:var(--label);font-size:14px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:8px;padding:7px 10px}
+textarea{width:100%;min-height:120px;font-family:var(--body);font-size:15px;line-height:1.55;resize:vertical}
+select{cursor:pointer}
+
+/* Today */
+.today{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.medal{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;text-align:center;font-family:var(--label);border:2px solid var(--accent);color:var(--accent)}
+.medal.d{border-color:var(--medina);color:var(--medina)}
+.medal small{display:block;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.medal b{font-size:24px;font-variant-numeric:tabular-nums}
+.today h3{font-family:var(--display);font-weight:600;font-size:clamp(22px,2.6vw,28px);margin:4px 0 6px;line-height:1.2}
+.today .why{margin:0 0 10px;font-size:16px}
+.refs{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline;margin:6px 0 12px}
+.refs .alt{font-family:var(--label);font-size:12.5px;color:var(--muted);text-decoration:none}
+.refs .alt:hover{color:var(--accent);text-decoration:underline}
+
+/* Map (spine) */
+.spine i{background:var(--line);cursor:pointer;transition:opacity .1s}
+.spine i.k{background:var(--mecca)}.spine i.d{background:var(--medina)}
+.spine i.z{background:var(--line);opacity:.7}
+.spine i.sel{box-shadow:0 0 0 2px var(--panel),0 0 0 3px var(--ink)}
+.spine:hover i:not(:hover){opacity:.55}
+.axis{display:flex;justify-content:space-between;font-family:var(--label);font-size:12px;color:var(--muted);margin-top:6px;min-width:560px}
+
+/* Waffle */
+.waffle{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.waffle button{aspect-ratio:1;border:0;border-radius:3px;cursor:pointer;font-family:var(--label);font-size:11px;font-weight:600;color:var(--bg);padding:0;font-variant-numeric:tabular-nums;transition:transform .1s}
+.waffle button.k{background:var(--mecca)}.waffle button.d{background:var(--medina)}
+.waffle button:hover{transform:scale(1.12)}
+.waffle button.sel{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink)}
+.waffle button.dim{opacity:.22}
+.cc .bigs{display:flex;gap:18px;margin:10px 0 2px;font-family:var(--label)}
+.cc .bigs b{display:block;font-size:30px;font-variant-numeric:tabular-nums;line-height:1}
+.cc.k .bigs b{color:var(--mecca)}.cc.d .bigs b{color:var(--medina)}
+
+/* Themes */
+.blk .track{display:flex;min-width:0}
+.seg-c{background:var(--ink);color:var(--bg)}
+.seg-p{background:repeating-linear-gradient(135deg,var(--line) 0 3px,var(--panel) 3px 7px);color:var(--ink);border:1px solid var(--muted)}
+.bar .seg-c,.bar .seg-p{display:flex;align-items:center;justify-content:center;font-family:var(--label);font-size:12px;font-weight:500;min-width:32px;border-radius:3px;white-space:nowrap;overflow:hidden}
+
+/* List */
+.list .row .acts{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.list .row.done{background:linear-gradient(90deg,var(--mecca-soft),transparent 40%)}
+.row .ttl{font-weight:600;font-size:16.5px}
+.row .ttl a{color:inherit;text-decoration:none}
+.meta a.ref{font-size:12.5px}
+.meta .rel{max-width:190px;white-space:normal;text-align:right;line-height:1.5}
+.meta .rel a{color:var(--muted);text-decoration:none}.meta .rel a:hover{color:var(--accent)}
+.conn.fix{background:var(--medina-soft);color:var(--ink)}
+.conn.fix b{color:var(--medina)}
+.toolbar input[type=search]{min-width:200px;flex:1}
+.empty{padding:28px;text-align:center;color:var(--muted)}
+
+/* Hadith */
+.lk .lk-n{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;justify-content:space-between}
+.lk .lk-n a{font-family:var(--label);font-size:12.5px;font-weight:600;color:var(--accent);text-decoration:none}
+
+/* Daily */
+.checks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:8px}
+.check{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px;cursor:pointer}
+.check:has(input:checked){border-color:var(--accent);background:var(--mecca-soft)}
+.check input{width:18px;height:18px;accent-color:var(--accent);margin-top:3px;flex:none}
+.check span{font-size:15px}.check small{display:block;font-family:var(--label);font-size:12px;color:var(--muted)}
+.meter{height:8px;background:var(--mecca-soft);border-radius:99px;overflow:hidden}
+.meter i{display:block;height:100%;background:var(--accent);border-radius:99px;transition:width .25s}
+.heat{display:grid;grid-template-rows:repeat(7,12px);grid-auto-flow:column;grid-auto-columns:12px;gap:3px;overflow-x:auto;padding:2px 2px 6px}
+.heat i,.hl i{display:block;width:12px;height:12px;border-radius:2px;background:var(--mecca-soft)}
+.h1{background:#c9d8ec!important}.h2{background:#8fb0db!important}.h3{background:#4f7fbf!important}.h4{background:#1f4f8f!important}
+:root[data-theme="dark"] .h1{background:#1f3352!important}:root[data-theme="dark"] .h2{background:#2f5582!important}:root[data-theme="dark"] .h3{background:#5583c0!important}:root[data-theme="dark"] .h4{background:#9cc0ee!important}
+.heat i.now{outline:2px solid var(--medina);outline-offset:1px}
+.hl{display:flex;gap:4px;align-items:center;font-family:var(--label);font-size:11.5px;color:var(--muted);margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-family:var(--label);font-size:26px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.15}
+.kpi span{font-family:var(--label);font-size:12.5px;color:var(--muted)}
+
+/* Journey */
+.jgrid{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px}
+.jgrid button{aspect-ratio:1;border:1px solid var(--line);background:var(--panel);border-radius:4px;font-family:var(--label);font-size:10.5px;color:var(--muted);cursor:pointer;padding:0;font-variant-numeric:tabular-nums}
+.jgrid button.dn.k{background:var(--mecca);border-color:var(--mecca);color:var(--bg)}
+.jgrid button.dn.d{background:var(--medina);border-color:var(--medina);color:var(--bg)}
+.jgrid button.now{box-shadow:0 0 0 2px var(--panel),0 0 0 4px var(--ink);color:var(--ink);font-weight:600}
+.jgrid button.sel{outline:2px dashed var(--accent);outline-offset:1px}
+.jgrid button:disabled{opacity:.45;cursor:default}
+
+/* Practice */
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:11px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-family:var(--body);font-size:15.5px;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--accent)}
+.opt.ok{border:2px solid var(--accent);background:var(--mecca-soft)}
+.opt.no{border:2px solid #b3412e;background:#fbe9e5}
+:root[data-theme="dark"] .opt.no{background:#3a1e19}
+.flash{perspective:1200px;height:270px;cursor:pointer;margin:4px 0 12px}
+.flash .in{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flash.flip .in{transform:rotateY(180deg)}
+.flash .f,.flash .b{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:10px;border:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:22px}
+.flash .f.k{border-top:4px solid var(--mecca)}.flash .f.d{border-top:4px solid var(--medina)}
+.flash .b{transform:rotateY(180deg);background:var(--mecca-soft)}
+.flash h3{font-family:var(--display);font-weight:600;font-size:24px;margin:8px 0}
+.vbars{display:flex;align-items:flex-end;gap:5px;height:130px;border-bottom:1px solid var(--line)}
+.vbars i{flex:1;max-width:44px;background:var(--accent);border-radius:3px 3px 0 0;min-height:2px}
+.vbars i:hover{opacity:.8}
+.vlab{display:flex;gap:5px;font-family:var(--label);font-size:11px;color:var(--muted);margin-top:3px}.vlab span{flex:1;max-width:44px;text-align:center}
+
+/* Tasbih */
+.tas{text-align:center}
+.tas .ar-big{font-family:var(--arabic);font-size:36px;color:var(--accent);margin:8px 0 0;line-height:1.6}
+.tas-btn{width:210px;height:210px;border-radius:50%;border:none;background:radial-gradient(circle at 35% 30%,#2d63aa,#0f2b4c);color:#f3f6fa;cursor:pointer;box-shadow:0 10px 30px rgba(15,43,76,.35);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:12px auto;user-select:none;-webkit-tap-highlight-color:transparent;touch-action:manipulation;font-family:var(--label)}
+.tas-btn b{font-size:60px;line-height:1;font-variant-numeric:tabular-nums}.tas-btn small{opacity:.8;font-size:13px}
+.tas-btn:active{transform:scale(.97)}
+.tas .meter{max-width:340px;margin:0 auto}.tas .meter i{background:var(--medina)}
+
+/* Card maker */
+#cv{width:100%;max-width:480px;height:auto;border-radius:10px;border:1px solid var(--line);display:block;margin:0 auto;background:#fff}
+.field{display:flex;flex-direction:column;gap:5px;margin-bottom:12px}
+.field select{width:100%}
+
+/* Journal */
+.entry{border-top:1px solid var(--line);padding:10px 0}
+.entry .em{display:flex;justify-content:space-between;gap:8px;align-items:center;font-family:var(--label);font-size:12.5px;color:var(--muted)}
+.entry p{margin:6px 0 0;white-space:pre-wrap}
+
+/* Progress */
+.hb{display:grid;grid-template-columns:150px minmax(0,1fr) 52px;gap:10px;align-items:center;font-family:var(--label);font-size:13.5px;margin:6px 0}
+.hb .t{height:12px;background:var(--mecca-soft);border-radius:3px;overflow:hidden}
+.hb .t i{display:block;height:100%;background:var(--accent);border-radius:0 3px 3px 0}
+.hb .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* Floating */
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-family:var(--label);font-size:12.5px;line-height:1.4;padding:6px 9px;border-radius:6px;opacity:0;transition:opacity .1s;z-index:60;max-width:280px}
+.tip.show{opacity:1}
+.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(16px);background:var(--accent);color:var(--bg);font-family:var(--label);font-size:14px;padding:9px 16px;border-radius:8px;opacity:0;transition:.25s;pointer-events:none;z-index:70}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+footer h3{font-family:var(--display);font-weight:600;color:var(--ink);font-size:var(--fs-h3);margin:22px 0 6px}
+footer ul{padding-left:18px;margin:6px 0}footer li{margin:4px 0}footer a{color:var(--accent)}
+.ftr-ar{font-family:var(--arabic);font-size:22px;color:var(--medina);text-align:center;margin-top:30px}
+@media (max-width:700px){.today{grid-template-columns:1fr}.waffle{grid-template-columns:repeat(10,minmax(0,1fr))}.jgrid{grid-template-columns:repeat(10,minmax(0,1fr))}.hb{grid-template-columns:110px minmax(0,1fr) 46px}}
+@media print{.topnav,.toolbar,.acts,.tip,.toast,#tools-print-hide{display:none!important}.mast::before{background:#fff}.mast,.mast h1,.mast .ar-b{color:#000!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav" aria-label="Sections"><ul id="navlist">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#today-sect">Today</a></li>
+    <li><a href="#map-sect">Mushaf map</a></li>
+    <li><a href="#contrast-sect">Mecca &amp; Medina</a></li>
+    <li><a href="#themes-sect">Ten themes</a></li>
+    <li><a href="#list-sect">The 100</a></li>
+    <li><a href="#adab-sect">Prophetic adab</a></li>
+    <li><a href="#daily-sect">Daily adab</a></li>
+    <li><a href="#journey-sect">100-day journey</a></li>
+    <li><a href="#practice-sect">Practice</a></li>
+    <li><a href="#tasbih-sect">Tasbih</a></li>
+    <li><a href="#card-sect">Card maker</a></li>
+    <li><a href="#journal-sect">Journal</a></li>
+    <li><a href="#progress-sect">My progress</a></li>
+  </ul><button class="themebtn" id="themeBtn" aria-label="Toggle dark mode">Dark mode</button></nav>
+
+  <header class="mast">
+    <div class="mast-in">
+      <p class="ar-b" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <p class="mast-bism-en">In the name of Allah, the Most Merciful, the Ever-Merciful</p>
+      <h1>El Haji Musa “Daddy” Reminders</h1>
+      <p class="mast-sub">100 direct instructions from the Qur'an and the adab of the Prophet ﷺ: where they come from, what they ask of us, and tools to live them every day</p>
+      <div class="mast-duas">
+        <p><span class="ar-d" lang="ar" dir="rtl">وَذَكِّرْ فَإِنَّ الذِّكْرَىٰ تَنفَعُ الْمُؤْمِنِينَ</span><span class="d-en">And remind, for the reminder benefits the believers.</span><a class="ref" href="https://quran.com/51/55" target="_blank" rel="noopener">Adh-Dhariyat 51:55</a></p>
+        <p><span class="ar-d" lang="ar" dir="rtl">وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ</span><span class="d-en">…and they advise one another to truth, and advise one another to patience.</span><a class="ref" href="https://quran.com/103/3" target="_blank" rel="noopener">Al-'Asr 103:3</a></p>
+      </div>
+    </div>
+  </header>
+
+  <!-- OVERVIEW -->
+  <section class="sect" id="overview">
+    <div class="eyebrow">Start here</div>
+    <h2>Overview</h2>
+    <div class="ov-grid">
+      <div class="ov-main">
+        <p>This page collects 100 direct instructions that Allah gives in the Qur'an, along with everyday manners from the Sunnah. It shows where each instruction sits in the mushaf and the themes they share, and it gives you tools to practise them one day at a time. <b style="color:var(--mecca)">Blue</b> marks instructions from Meccan surahs and <b style="color:var(--medina)">gold</b> marks those from Medinan surahs throughout.</p>
+        <ol class="ov-parts" id="ovParts"></ol>
+        <p class="ov-ex"><b>These are reminders, not rulings.</b> Each instruction is a short summary of a verse's meaning, not a translation. Every reference links to Quran.com for the Arabic, full translations and tafsir. Matters of law, such as inheritance, penalties and marriage, belong with qualified scholars.</p>
+      </div>
+      <aside class="ov-note" aria-label="A note">
+        <span class="eyebrow">A note</span>
+        <p>These reminders are gathered in the spirit of El Haji Musa, “Daddy”, who taught that good character and adab are part of faith.</p>
+        <p>The list is widely shared as “100 direct instructions by Allah in the Qur'an”. Its references have been checked here, one has been corrected, and each one is linked so that anyone can verify it.</p>
+        <p>We ask Allah to accept this as sadaqah jariyah. Whatever is correct is from Allah, and any error is our own.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- TODAY -->
+  <section class="sect" id="today-sect">
+    <div class="eyebrow"><span class="part">Part 1</span><span id="todayDate"></span></div>
+    <h2 data-src="quran,list">Today's reminder</h2>
+    <p>A new instruction each day, going through all 100 in turn. Read it, open the verse, and try to live it before the day ends.</p>
+    <div class="card today" id="todayCard"></div>
+  </section>
+
+  <!-- MAP -->
+  <section class="sect" id="map-sect">
+    <div class="eyebrow"><span class="part">Part 2</span>114 surahs · <span id="mapStat"></span></div>
+    <h2 data-src="tanzilmeta,tanzilorder,orderMap">Where the 100 sit in the mushaf</h2>
+    <p>Each bar is one surah. A bar's height shows how many of the 100 instructions take their main verse from that surah, and grey stubs are surahs the list does not cite. Switch between the mushaf order and the order of revelation. <b>Tap any bar</b> to see its instructions.</p>
+    <div class="spine-box">
+      <div class="spine-top">
+        <span class="tlab">Bar chart · instructions per surah</span>
+        <div class="seg" role="group" aria-label="Arrange the map">
+          <button data-mo="mushaf" aria-pressed="true">Mushaf order</button>
+          <button data-mo="chron" aria-pressed="false">Revelation order</button>
+        </div>
+        <div class="legend"><span><i class="dot" style="background:var(--mecca)"></i>Meccan</span><span><i class="dot" style="background:var(--medina)"></i>Medinan</span><span><i class="dot" style="background:var(--line)"></i>Not cited</span></div>
+      </div>
+      <div class="spine" id="spine" style="height:110px"></div>
+      <div class="axis"><span id="axL">1 · Al-Fatihah</span><span>bar height = instructions citing the surah</span><span id="axR">114 · An-Nas</span></div>
+    </div>
+    <div class="detail" id="mapDetail" aria-live="polite"></div>
+  </section>
+
+  <!-- CONTRAST -->
+  <section class="sect" id="contrast-sect">
+    <div class="eyebrow"><span class="part">Part 3</span>Two phases, one way of life</div>
+    <h2 data-src="itqan,tanzilorder,orderMap">Mecca shapes the believer. Medina shapes the community.</h2>
+    <p>The instructions follow the pattern of revelation. Those from Meccan surahs mostly concern faith, humility and how we speak, while those from Medinan surahs add family, money, justice and law. Each square below is one instruction, numbered 1 to 100. <b>Tap a square</b> to read it.</p>
+    <div class="contrast" id="contrast"></div>
+    <div style="margin-top:14px" class="waffle" id="waffle" aria-label="100 instructions coloured by Meccan or Medinan surah"></div>
+    <div class="detail" id="wDetail" aria-live="polite"></div>
+  </section>
+
+  <!-- THEMES -->
+  <section class="sect" id="themes-sect">
+    <div class="eyebrow"><span class="part">Part 4</span>Ten themes</div>
+    <h2 data-src="list">Ten themes, one character</h2>
+    <p>The 100 instructions grouped by theme. Bar length shows how many instructions each theme has. Colour the bars by surah type, or by whether the instruction is a <b>command</b> (“do”) or a <b>prohibition</b> (“do not”). <b>Tap any segment</b> to see the instructions in it.</p>
+    <div class="spine-top" style="margin-bottom:10px">
+      <div class="seg" role="group" aria-label="Colour themes by">
+        <button data-tm="type" aria-pressed="true">Meccan / Medinan</button>
+        <button data-tm="kind" aria-pressed="false">Command / Prohibition</button>
+      </div>
+      <div class="legend" id="themeLegend"></div>
+    </div>
+    <div class="blocks" id="themes"></div>
+    <div class="detail" id="tDetail" aria-live="polite"></div>
+  </section>
+
+  <!-- LIST -->
+  <div class="list-wrap">
+    <div class="sect" id="list-sect">
+      <div class="eyebrow"><span class="part">Part 5</span>Every instruction</div>
+      <h2 data-src="quran,list,fix">The 100 instructions</h2>
+      <p>Each instruction with its verse, surah, theme and an example from the Qur'an. Arrange and filter the list with the bar below, which stays on screen as you scroll. Use <b>Practising</b> and <b>Save</b> to track your own progress. They are stored only on this device.</p>
+    </div>
+    <div class="toolbar" id="toolbar">
+      <div class="tgroup"><span class="tlab">Arrange</span>
+        <div class="seg" role="group" aria-label="Arrange the list" id="arrSeg">
+          <button data-a="num" aria-pressed="true">1–100</button>
+          <button data-a="mushaf" aria-pressed="false">Mushaf order</button>
+          <button data-a="chron" aria-pressed="false">Revelation</button>
+          <button data-a="theme" aria-pressed="false">Theme</button>
+        </div></div>
+      <div class="tgroup"><span class="tlab">Show</span>
+        <div class="seg" role="group" aria-label="Filter the list" id="fltSeg"></div></div>
+      <input type="search" id="q" placeholder="Search: anger, parents, 49:12…" aria-label="Search the instructions">
+      <span class="tstat" id="tstat"></span>
+    </div>
+    <div class="list" id="list"></div>
+  </div>
+
+  <!-- ADAB -->
+  <section class="sect" id="adab-sect">
+    <div class="eyebrow"><span class="part">Part 6</span>From the Sunnah</div>
+    <h2 data-src="sunnah">The adab of the Prophet ﷺ</h2>
+    <p>Twenty-four authentic hadith on everyday manners: speech, anger, family, neighbours, guests, eating and greeting. The meanings are paraphrased, and each one links to the full narration on Sunnah.com.</p>
+    <div class="links" id="adab"></div>
+  </section>
+
+  <!-- DAILY -->
+  <section class="sect" id="daily-sect">
+    <div class="eyebrow"><span class="part">Part 7</span>Fourteen small habits</div>
+    <h2 data-src="quran,sunnah">The daily adab checklist</h2>
+    <p>A checklist that starts fresh each day. Finish every item to build a streak, and the calendar on the right shows the last 20 weeks.</p>
+    <div class="grid2">
+      <div>
+        <div class="flex" style="justify-content:space-between;margin-bottom:8px"><span class="lab"><b id="dDone">0</b> of <b id="dTot">0</b> today · streak <b id="dStreak">0</b> days</span><button class="btn sm" id="dClear">Clear today</button></div>
+        <div class="meter" style="margin-bottom:12px"><i id="dBar" style="width:0"></i></div>
+        <div class="checks" id="checks"></div>
+      </div>
+      <div class="card"><span class="lab">Last 20 weeks</span><div class="heat" id="heat" style="margin-top:8px"></div>
+        <div class="hl">Less <i></i><i class="h1"></i><i class="h2"></i><i class="h3"></i><i class="h4"></i> More</div></div>
+    </div>
+  </section>
+
+  <!-- JOURNEY -->
+  <section class="sect" id="journey-sect">
+    <div class="eyebrow"><span class="part">Part 8</span>One a day</div>
+    <h2>The 100-day journey</h2>
+    <p>Work through the list from #1 to #100, one instruction a day. Each square is a day: completed days are coloured blue or gold, and today is outlined. Tap any past day to look back at it.</p>
+    <div class="grid2">
+      <div class="card" id="jMain"></div>
+      <div class="card"><div class="jgrid" id="jGrid"></div><div class="flex" style="margin-top:12px;justify-content:space-between"><span class="lab" id="jStat"></span><button class="btn sm" id="jRestart">Restart</button></div></div>
+    </div>
+  </section>
+
+  <!-- PRACTICE -->
+  <section class="sect" id="practice-sect">
+    <div class="eyebrow"><span class="part">Part 9</span>Learn them by heart</div>
+    <h2>Quiz and flashcards</h2>
+    <p>Test yourself on the verse behind each instruction, or study with flashcards. You can focus on a single theme. Every answer links to its verse, so you learn as you go.</p>
+    <div class="spine-top" style="margin-bottom:12px;justify-content:flex-start;gap:10px">
+      <div class="seg" role="group" id="pMode"><button data-m="quiz" aria-pressed="true">Quiz</button><button data-m="flash" aria-pressed="false">Flashcards</button></div>
+      <select id="pType"><option value="ref">Find the verse</option><option value="ins">Name the instruction</option></select>
+      <select id="pCat"><option value="all">All themes</option></select>
+    </div>
+    <div class="grid2"><div class="card" id="pBox"></div><div class="card" id="pSide"></div></div>
+  </section>
+
+  <!-- TASBIH -->
+  <section class="sect" id="tasbih-sect">
+    <div class="eyebrow"><span class="part">Part 10</span>Remembrance</div>
+    <h2 data-src="tasbih">Tasbih counter</h2>
+    <p>A counter for the dhikr taught by the Prophet ﷺ, with the source of each. Tap the circle, or press the space bar on a computer.</p>
+    <div class="grid2">
+      <div class="card tas">
+        <select id="tPreset" style="width:100%;max-width:380px"></select>
+        <p class="ar-big" id="tAr" lang="ar" dir="rtl"></p>
+        <div class="lab" id="tSrc" style="text-transform:none;letter-spacing:0;font-size:13px"></div>
+        <button class="tas-btn" id="tBtn" aria-label="Count"><b id="tCount">0</b><small id="tOf"></small></button>
+        <div class="meter"><i id="tRing" style="width:0"></i></div>
+        <div class="flex" style="justify-content:center;margin-top:12px"><button class="btn sm" id="tMinus">−1</button><button class="btn sm" id="tReset">Reset</button><label class="lab" style="text-transform:none;letter-spacing:0"><input type="checkbox" id="tVib" checked> Vibrate at target</label></div>
+      </div>
+      <div class="card"><div class="kpis" style="grid-template-columns:1fr 1fr"><div class="kpi"><b id="tToday">0</b><span>today</span></div><div class="kpi"><b id="tAll">0</b><span>all time</span></div></div>
+        <div class="lab" style="margin:14px 0 6px">Last 14 days</div><div id="tChart"></div></div>
+    </div>
+  </section>
+
+  <!-- CARD MAKER -->
+  <section class="sect" id="card-sect">
+    <div class="eyebrow"><span class="part">Part 11</span>Share the reminder</div>
+    <h2>Reminder card maker</h2>
+    <p>Turn any instruction or hadith into an image for WhatsApp Status, Instagram or a masjid noticeboard. Every card includes its reference so readers can check it.</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="field"><span class="lab">Reminder</span><select id="cSrc"></select></div>
+        <div class="flex" style="align-items:flex-end">
+          <div class="field" style="flex:1"><span class="lab">Size</span><select id="cSize"><option value="sq">Square 1080×1080</option><option value="story">Story 1080×1920</option><option value="wide">Wide 1600×900</option></select></div>
+          <div class="field" style="flex:1"><span class="lab">Style</span><select id="cTheme"><option value="navy">Navy &amp; gold</option><option value="paper">Paper</option><option value="night">Night</option></select></div>
+        </div>
+        <label class="lab" style="display:block;text-transform:none;letter-spacing:0;margin-bottom:12px"><input type="checkbox" id="cEx" checked> Include the example or context</label>
+        <div class="flex"><button class="btn pri" id="cDl">Download PNG</button><button class="btn" id="cShare">Share image</button><button class="btn" id="cToday">Use today's</button></div>
+      </div>
+      <div class="card"><canvas id="cv" width="1080" height="1080"></canvas></div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section class="sect" id="journal-sect">
+    <div class="eyebrow"><span class="part">Part 12</span>Muhasabah</div>
+    <h2>Reflection journal</h2>
+    <p>Write down how you will act on a reminder, or how it went. Your entries stay private on this device, and you can export them as a text file.</p>
+    <div class="grid2">
+      <div class="card">
+        <div class="field"><span class="lab">Reminder</span><select id="jnSel"></select></div>
+        <p class="small mut" id="jnPrompt" style="margin:0 0 10px"></p>
+        <textarea id="jnText" placeholder="Today I will… / I noticed… / I ask Allah to help me with…"></textarea>
+        <div class="flex" style="margin-top:10px"><button class="btn pri" id="jnSave">Save entry</button><button class="btn" id="jnExport">Export .txt</button><select id="jnFilter"><option value="">All entries</option><option value="sel">This reminder only</option></select></div>
+      </div>
+      <div class="card"><span class="lab">Entries</span><div id="jnList"></div></div>
+    </div>
+  </section>
+
+  <!-- PROGRESS -->
+  <section class="sect" id="progress-sect">
+    <div class="eyebrow"><span class="part">Part 13</span>Your dashboard</div>
+    <h2>My progress</h2>
+    <p>Everything you have tracked on this device in one place. To move your progress to another phone or computer, export a backup and import it there.</p>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid2" style="margin-top:14px">
+      <div class="card"><h3>Practising, by theme</h3><div id="pgCat"></div></div>
+      <div class="card"><h3>Quiz scores</h3><p class="small mut" style="margin:0 0 8px">Your last 12 quizzes, each out of 10</p><div id="pgQuiz"></div></div>
+    </div>
+    <div class="flex" style="margin-top:14px"><button class="btn pri" id="bkExport">Export backup (.json)</button><label class="btn">Import backup<input type="file" id="bkImport" accept="application/json" hidden></label><button class="btn" id="resetMarks">Reset practising &amp; saved</button><button class="btn" onclick="window.print()">Print the list</button></div>
+  </section>
+
+  <footer id="sources">
+    <h3>Sources and notes</h3>
+    <ul>
+      <li>Qur'an references link to <a href="https://quran.com" target="_blank" rel="noopener">Quran.com</a> for the Arabic text, translations and tafsir. The instruction wording on this page is a short paraphrase of meaning, not a translation.</li>
+      <li>Surah names, verse counts, Meccan / Medinan type and revelation order come from Tanzil's <a href="https://tanzil.net/docs/quran_metadata" target="_blank" rel="noopener">Quran Metadata</a> and <a href="https://tanzil.net/docs/revelation_order" target="_blank" rel="noopener">Revelation Order</a>, the same data used by the <a href="https://ihinds.github.io/quran-order-map/" target="_blank" rel="noopener">Quran Order Map</a>. Scholars differ on the type of about a dozen surahs.</li>
+      <li>Hadith link to <a href="https://sunnah.com" target="_blank" rel="noopener">Sunnah.com</a>. Hadith numbering differs between editions.</li>
+      <li><b>Correction to the circulated list:</b> #29 read “Do not spy and backbite (2:283)”. That repeated #30 and cited the wrong verse, because 2:283 concerns testimony. It now reads “Do not conceal testimony (2:283)”. Items #46, #49, #75 and #90 were reworded to match their verses more closely.</li>
+      <li>Personal data (practising, saved, checklist, journey, quiz scores, tasbih counts and journal) is stored only in your browser.</li>
+    </ul>
+    <p class="ftr-ar" lang="ar" dir="rtl">وَذَكِّرْ فَإِنَّ الذِّكْرَىٰ تَنفَعُ الْمُؤْمِنِينَ</p>
+    <p style="text-align:center">Share it. It is sadaqah, in sha Allah. · El Haji Musa “Daddy” Reminders</p>
+  </footer>
+</div>
+<div class="tip" id="tip"></div><div class="toast" id="toast"></div>
+
+<script>
+const CATS = {
+  speech:"Speech", conduct:"Character & Conduct", family:"Family", wealth:"Money & Trade",
+  justice:"Justice & Society", charity:"Charity", faith:"Faith & Worship", mercy:"Mercy & Hope",
+  law:"Halal & Haram", war:"Conflict & Peace"
+};
+const Q = [
+ {n:1,t:"Do not be rude in speech",r:"3:159",c:"speech",e:"Allah tells the Prophet ﷺ that his gentleness, a mercy from Allah, kept the companions close. Had he been harsh, they would have scattered from him."},
+ {n:2,t:"Restrain your anger",r:"3:134",a:["42:37"],c:"conduct",e:"The people of taqwa include those who hold back their anger and pardon others. Allah loves those who do good."},
+ {n:3,t:"Be good to others",r:"4:36",a:["28:77"],c:"conduct",e:"Kindness is owed to parents, relatives, orphans, the needy, the near and distant neighbour, the companion at your side and the traveller."},
+ {n:4,t:"Do not be arrogant",r:"7:13",a:["7:12","31:18"],c:"conduct",e:"Iblis was the first to say “I am better than him.” His arrogance is what got him expelled."},
+ {n:5,t:"Forgive others for their mistakes",r:"7:199",a:["24:22"],c:"conduct",e:"After Abu Bakr vowed to stop supporting a relative who had wronged him, Allah revealed: let them pardon and overlook. Do you not love that Allah should forgive you? (24:22)"},
+ {n:6,t:"Speak to people mildly",r:"20:44",c:"speech",e:"Musa and Harun were sent to Pharaoh, the worst tyrant of his age. Even so, they were told to speak to him gently so he might take heed."},
+ {n:7,t:"Lower your voice",r:"31:19",c:"speech",e:"Luqman advised his son to walk with moderation and to lower his voice."},
+ {n:8,t:"Do not ridicule others",r:"49:11",c:"speech",e:"The one mocked may be better than the one mocking. Do not insult one another or call each other by offensive nicknames."},
+ {n:9,t:"Be dutiful to your parents",r:"17:23",a:["31:14","46:15"],c:"family",e:"The command to worship Allah alone and the command to be good to parents come in the same verse."},
+ {n:10,t:"Do not say even “uff” to your parents",r:"17:23",a:["17:24"],c:"family",e:"When they reach old age, speak to them with honour and lower to them the wing of humility. Pray: “My Lord, have mercy on them as they raised me when I was small.”"},
+ {n:11,t:"Do not enter your parents' private room without permission",r:"24:58",a:["24:59"],c:"family",e:"Children and household members ask permission at three times of privacy: before Fajr, at the midday rest and after 'Isha."},
+ {n:12,t:"Write down the debt",r:"2:282",c:"wealth",e:"The longest verse in the Qur'an is about recording a debt in writing, with witnesses. Being clear protects trust between people."},
+ {n:13,t:"Do not follow anyone blindly",r:"2:170",a:["17:36"],c:"faith",e:"Some said, “We follow what we found our forefathers doing.” They are asked: even if their forefathers understood nothing and were not guided?"},
+ {n:14,t:"Give the debtor more time if he is in hardship",r:"2:280",c:"wealth",e:"Give respite until things are easier for him. Writing the debt off as charity is better, if only you knew."},
+ {n:15,t:"Do not consume interest (riba)",r:"2:275",a:["2:278-279","3:130"],c:"wealth",e:"Allah has permitted trade and forbidden riba."},
+ {n:16,t:"Do not engage in bribery",r:"2:188",c:"wealth",e:"Do not pass your wealth to those in authority to knowingly take a share of other people's property in sin."},
+ {n:17,t:"Do not break your promises",r:"2:177",a:["17:34","5:1"],c:"conduct",e:"True righteousness includes keeping promises once they are made. Every covenant will be asked about (17:34)."},
+ {n:18,t:"Keep the trust (amanah)",r:"2:283",a:["4:58"],c:"conduct",e:"Whoever is entrusted with something must return it faithfully and fear Allah, his Lord."},
+ {n:19,t:"Do not mix truth with falsehood",r:"2:42",c:"speech",e:"Do not cover the truth with falsehood, and do not hide the truth when you know it."},
+ {n:20,t:"Judge between people with justice",r:"4:58",c:"justice",e:"Allah commands that trusts go to those they belong to, and that people be judged with justice."},
+ {n:21,t:"Stand out firmly for justice",r:"4:135",c:"justice",e:"Be witnesses for Allah, even against yourselves, your parents or your relatives, whether rich or poor."},
+ {n:22,t:"Distribute the wealth of the deceased among the family",r:"4:7",a:["4:11-12"],c:"law",e:"Allah Himself sets out the shares of the estate. Inheritance is not left to whim.",x:"Have shares calculated by a qualified scholar."},
+ {n:23,t:"Women also have the right to inheritance",r:"4:7",c:"law",e:"Men have a share, and women have a share, of what parents and relatives leave, whether a little or a lot. It is a fixed share."},
+ {n:24,t:"Do not devour the property of orphans",r:"4:10",a:["6:152"],c:"wealth",e:"Those who wrongfully consume orphans' wealth are only filling their bellies with fire."},
+ {n:25,t:"Protect and care for orphans",r:"2:220",a:["93:9"],c:"family",e:"Setting their affairs right is best. If you share your affairs with theirs, they are your brothers."},
+ {n:26,t:"Do not consume one another's wealth unjustly",r:"4:29",c:"wealth",e:"Wealth may change hands only through trade agreed by both sides."},
+ {n:27,t:"Try to make peace between people",r:"49:9",a:["49:10","4:114"],c:"justice",e:"The believers are brothers, so make peace between your brothers (49:10)."},
+ {n:28,t:"Avoid suspicion",r:"49:12",c:"speech",e:"Avoid much suspicion, because some suspicion is a sin."},
+ {n:29,t:"Do not conceal testimony",r:"2:283",a:["2:282"],c:"justice",e:"Whoever hides testimony has a sinful heart.",x:"Corrected. The original list had “Do not spy and backbite (2:283)”, which repeated #30 and cited the wrong verse."},
+ {n:30,t:"Do not spy or backbite",r:"49:12",c:"speech",e:"Would any of you like to eat the flesh of his dead brother? You would hate it."},
+ {n:31,t:"Spend wealth in charity",r:"57:7",c:"charity",e:"Spend from what Allah has made you trustees over."},
+ {n:32,t:"Encourage feeding the poor",r:"107:3",a:["69:34","89:18"],c:"charity",e:"Denying the religion is tied to pushing away the orphan and not urging others to feed the poor (107:1–3)."},
+ {n:33,t:"Help those in need by seeking them out",r:"2:273",c:"charity",e:"Some of the poor are too dignified to beg. The unaware think them rich, but you can recognise them by their signs."},
+ {n:34,t:"Do not spend extravagantly",r:"17:29",a:["17:26-27","25:67"],c:"wealth",e:"Do not tie your hand to your neck, and do not stretch it out completely. The servants of the Most Merciful keep to the middle way in spending (25:67)."},
+ {n:35,t:"Do not spoil charity with reminders or hurt",r:"2:264",c:"charity",e:"Such charity is like soil on a smooth rock. A downpour comes and leaves it bare."},
+ {n:36,t:"Honour your guests",r:"51:26",a:["51:24-27"],c:"conduct",e:"Ibrahim hurried to his family and brought a fattened calf for guests he did not know, then set it close to them."},
+ {n:37,t:"Practise righteousness yourself before enjoining it on others",r:"2:44",a:["61:2-3"],c:"conduct",e:"Do you order righteousness for others and forget yourselves, while you recite the Book?"},
+ {n:38,t:"Do not spread corruption on the earth",r:"2:60",a:["7:56"],c:"conduct",e:"After twelve springs gushed out for Bani Isra'il: eat and drink from Allah's provision, and do not cause corruption on the earth."},
+ {n:39,t:"Do not prevent people from the masjids",r:"2:114",c:"faith",e:"Who does greater wrong than one who prevents Allah's name from being remembered in His masjids?"},
+ {n:40,t:"Fight only those who fight you",r:"2:190",c:"war",e:"Fight those who fight you, but do not transgress. Allah does not love transgressors."},
+ {n:41,t:"Keep the limits and etiquette of war",r:"2:191-192",a:["8:61"],c:"war",e:"If they stop, Allah is Forgiving and Merciful. If they incline to peace, incline to it too (8:61)."},
+ {n:42,t:"Do not turn your back in battle",r:"8:15",c:"war",e:"When you meet an attacking army, do not turn your backs to them."},
+ {n:43,t:"There is no compulsion in religion",r:"2:256",c:"faith",e:"The right way has become clearly distinct from error."},
+ {n:44,t:"Believe in all the prophets",r:"2:285",a:["2:136"],c:"faith",e:"The believers say, “We make no distinction between any of His messengers.”"},
+ {n:45,t:"No intercourse during the menstrual period",r:"2:222",c:"law",e:"Allah loves those who turn to Him in repentance and those who keep themselves pure."},
+ {n:46,t:"Nurse your children for two complete years",r:"2:233",c:"family",e:"Mothers may nurse for two full years, for whoever wishes to complete the nursing. The father provides for mother and child fairly.",x:"Wording made exact: the two years are “for whoever wishes to complete” the nursing."},
+ {n:47,t:"Do not even approach unlawful sexual relations",r:"17:32",a:["24:30-31"],c:"law",e:"The command is not to go near it, which means avoiding the paths that lead to it. It is an immorality and an evil way."},
+ {n:48,t:"Choose leaders by merit",r:"2:247",a:["4:58"],c:"justice",e:"Talut was chosen as king for the knowledge and strength Allah gave him, not for his wealth."},
+ {n:49,t:"Allah does not burden a soul beyond its capacity",r:"2:286",a:["2:185"],c:"mercy",e:"So do not burden others beyond theirs. The verse ends with the du'a: “Our Lord, do not place on us a burden we cannot bear.”",x:"Wording made exact: the verse describes Allah's mercy, and the lesson is to show the same mercy to others."},
+ {n:50,t:"Do not become divided",r:"3:103",a:["8:46"],c:"faith",e:"Hold firmly to the rope of Allah together. He joined your hearts, and by His favour you became brothers."},
+ {n:51,t:"Reflect on the wonders of creation",r:"3:190-191",c:"faith",e:"People of understanding remember Allah standing, sitting and lying down, and reflect on the heavens and the earth: “Our Lord, You did not create this without purpose.”"},
+ {n:52,t:"Men and women receive equal reward for their deeds",r:"3:195",a:["16:97","33:35"],c:"faith",e:"“I will not let the deeds of any of you go to waste, male or female. You are from one another.”"},
+ {n:53,t:"Do not marry those in prohibited blood relationships",r:"4:23",c:"law",e:"The verse lists the relatives one may not marry, including mothers, daughters, sisters, aunts and nieces."},
+ {n:54,t:"Men carry responsibility for maintaining and protecting the family",r:"4:34",a:["2:228","30:21"],c:"family",e:"Men are qawwamun, meaning maintainers and protectors, partly because they spend from their wealth. Marriage is built on affection and mercy (30:21)."},
+ {n:55,t:"Do not be miserly",r:"4:37",c:"wealth",e:"The verse condemns those who are stingy, tell others to be stingy, and hide the bounty Allah has given them."},
+ {n:56,t:"Do not harbour envy",r:"4:54",a:["4:32","113:5"],c:"conduct",e:"Do not wish for what Allah has given others over you. Ask Allah from His bounty (4:32)."},
+ {n:57,t:"Do not kill one another",r:"4:92-93",a:["4:29","5:32"],c:"justice",e:"Killing one soul unjustly is like killing all of mankind, and saving one is like saving all of mankind (5:32)."},
+ {n:58,t:"Do not be an advocate for the deceitful",r:"4:105",c:"justice",e:"The Book was revealed so the Prophet ﷺ would judge by what Allah showed him and never argue on behalf of the treacherous."},
+ {n:59,t:"Do not cooperate in sin and aggression",r:"5:2",c:"conduct",e:"Do not help one another in sin and transgression, and fear Allah."},
+ {n:60,t:"Cooperate in righteousness and piety",r:"5:2",c:"conduct",e:"Help one another in goodness and taqwa."},
+ {n:61,t:"Being in the majority is not a measure of truth",r:"6:116",c:"faith",e:"If you obey most of those on earth, they will lead you away from Allah's path. They follow only assumption."},
+ {n:62,t:"Be just, even with those you dislike",r:"5:8",c:"justice",e:"Do not let hatred of a people stop you from being just. Be just: that is closer to taqwa."},
+ {n:63,t:"Penalties for crimes are a deterrent, carried out by lawful authority",r:"5:38",a:["5:39"],c:"justice",e:"The penalty for theft is a deterrent from Allah. Yet whoever repents and puts things right, Allah turns to him in mercy (5:39).",x:"Hudud penalties belong to a lawful court with full conditions. Individuals may never carry them out."},
+ {n:64,t:"Strive against sinful and unlawful acts",r:"5:63",a:["3:104"],c:"conduct",e:"Why did their rabbis and scholars not forbid them from sinful speech and from consuming what is unlawful?"},
+ {n:65,t:"Dead animals, blood and the flesh of swine are prohibited",r:"5:3",a:["2:173"],c:"law",e:"The exception is necessity: whoever is forced by hunger, without inclining to sin, will find Allah Forgiving and Merciful."},
+ {n:66,t:"Avoid intoxicants and alcohol",r:"5:90",a:["5:91"],c:"law",e:"Intoxicants are filth from the work of Shaytan, so avoid them so that you may succeed."},
+ {n:67,t:"Do not gamble",r:"5:90",a:["5:91"],c:"law",e:"Shaytan wants to stir up enmity and hatred between you through alcohol and gambling, and to keep you from remembering Allah and from prayer (5:91)."},
+ {n:68,t:"Do not insult the deities others worship",r:"6:108",c:"speech",e:"Otherwise they may insult Allah out of hostility, without knowledge."},
+ {n:69,t:"Do not cheat in weights and measures",r:"6:152",a:["83:1-3","11:84-85"],c:"wealth",e:"Woe to those who give short measure (83:1). Prophet Shu'ayb warned his people about this very sin."},
+ {n:70,t:"Eat and drink, but do not be wasteful",r:"7:31",c:"law",e:"Allah does not love the wasteful."},
+ {n:71,t:"Wear good clothes for prayer",r:"7:31",c:"faith",e:"Children of Adam, wear your adornment at every place of prayer."},
+ {n:72,t:"Protect those who seek your protection",r:"9:6",c:"justice",e:"Even when an idolater asks for refuge, grant it so he can hear the word of Allah, then take him to a place of safety."},
+ {n:73,t:"Keep pure",r:"9:108",a:["2:222","5:6"],c:"faith",e:"In it are men who love to purify themselves, and Allah loves those who purify themselves."},
+ {n:74,t:"Never give up hope of Allah's mercy",r:"12:87",c:"mercy",e:"After years without Yusuf, Ya'qub told his sons to go and search for Yusuf and his brother, and not to despair of Allah's relief."},
+ {n:75,t:"Allah forgives those who did wrong in ignorance and then repent",r:"16:119",c:"mercy",e:"…then they repented afterwards and set things right. Your Lord is Forgiving and Merciful.",x:"Wording made exact: the verse includes repentance and making things right."},
+ {n:76,t:"Invite to Allah with wisdom and good advice",r:"16:125",c:"faith",e:"Call to the way of your Lord with wisdom and good instruction, and argue in the best way."},
+ {n:77,t:"No one will bear another's sins",r:"17:15",a:["6:164","53:38"],c:"justice",e:"No bearer of burdens will carry the burden of another."},
+ {n:78,t:"Do not kill your children for fear of poverty",r:"17:31",a:["6:151"],c:"family",e:"We provide for them and for you."},
+ {n:79,t:"Do not pursue what you have no knowledge of",r:"17:36",a:["49:6"],c:"speech",e:"Your hearing, sight and heart will all be questioned. Verify news before acting on it (49:6)."},
+ {n:80,t:"Keep away from what is vain",r:"23:3",a:["25:72","28:55"],c:"conduct",e:"The successful believers are those who turn away from idle talk."},
+ {n:81,t:"Do not enter others' houses without permission",r:"24:27",a:["24:28"],c:"conduct",e:"Ask permission and greet the people of the house. If you are told to go back, go back. That is purer for you."},
+ {n:82,t:"Allah promises security to those who believe and do good",r:"24:55",c:"faith",e:"He will replace their fear with security, as long as they worship Him without associating anything with Him."},
+ {n:83,t:"Walk on the earth in humility",r:"25:63",c:"conduct",e:"The servants of the Most Merciful walk humbly. When the ignorant address them, they reply with words of peace."},
+ {n:84,t:"Do not neglect your share of this world",r:"28:77",c:"conduct",e:"Qarun was advised: seek the Hereafter with what Allah has given you, do not forget your share of this world, and do good as Allah has done good to you."},
+ {n:85,t:"Do not call upon any other god alongside Allah",r:"28:88",a:["112:1-4"],c:"faith",e:"Everything will perish except His Face."},
+ {n:86,t:"Avoid the sin of the people of Lut",r:"29:28-29",a:["7:80-81"],c:"law",e:"Prophet Lut warned his people against a shameless act that no nation had done before them."},
+ {n:87,t:"Enjoin what is right, forbid what is wrong, and be patient",r:"31:17",a:["3:104"],c:"conduct",e:"Luqman told his son: establish prayer, enjoin good, forbid evil, and be patient with whatever befalls you."},
+ {n:88,t:"Do not walk on the earth in arrogance",r:"31:18",c:"conduct",e:"Do not turn your cheek away from people in contempt, and do not walk proudly on the earth."},
+ {n:89,t:"Observe modesty in dress and do not display finery",r:"33:33",a:["24:30-31","33:59"],c:"law",e:"Believing men and believing women are both told to lower their gaze and guard their modesty (24:30–31)."},
+ {n:90,t:"Allah forgives all sins for those who turn back to Him",r:"39:53",a:["39:54"],c:"mercy",e:"Allah forgives all sins. Turn back to your Lord and submit to Him (39:54).",x:"Wording made exact: the next verse ties forgiveness to turning back to Allah."},
+ {n:91,t:"Do not despair of the mercy of Allah",r:"39:53",c:"mercy",e:"“O My servants who have wronged themselves, do not despair of the mercy of Allah.”"},
+ {n:92,t:"Repel evil with good",r:"41:34",a:["13:22","23:96"],c:"conduct",e:"Then the one you had enmity with becomes like a devoted friend."},
+ {n:93,t:"Decide affairs by consultation",r:"42:38",a:["3:159"],c:"justice",e:"The believers conduct their affairs by mutual consultation (shura)."},
+ {n:94,t:"The noblest of you is the most righteous",r:"49:13",c:"faith",e:"Allah made us nations and tribes so we may know one another, not so we may boast."},
+ {n:95,t:"There is no monasticism in religion",r:"57:27",a:["2:143"],c:"faith",e:"Monasticism was something people invented themselves. Allah did not prescribe it for them. This is a nation of the middle way (2:143)."},
+ {n:96,t:"Allah raises those with knowledge in rank",r:"58:11",a:["20:114","39:9"],c:"faith",e:"Pray: “My Lord, increase me in knowledge” (20:114)."},
+ {n:97,t:"Treat non-Muslims kindly and fairly",r:"60:8",c:"justice",e:"Allah does not forbid you from being kind and just to those who have not fought you over religion or driven you from your homes."},
+ {n:98,t:"Protect yourself from greed",r:"64:16",a:["59:9"],c:"wealth",e:"Whoever is saved from the greed of his own soul will be among the successful."},
+ {n:99,t:"Seek Allah's forgiveness; He is Forgiving, Merciful",r:"73:20",a:["71:10-12"],c:"mercy",e:"Nuh told his people: ask your Lord for forgiveness. He will send you rain and increase you in wealth and children (71:10–12)."},
+ {n:100,t:"Do not turn away one who asks",r:"93:10",a:["93:9"],c:"charity",e:"Do not oppress the orphan, and do not turn away the one who asks."}
+];
+const H = [
+ {t:"Do not become angry",e:"A man asked for advice. The Prophet ﷺ said, “Do not become angry,” and repeated it several times.",s:"Sahih al-Bukhari 6116",u:"bukhari:6116"},
+ {t:"True strength is controlling yourself in anger",e:"The strong one is not the one who wins at wrestling. The strong one is the one who controls himself when angry.",s:"Sahih al-Bukhari 6114 · Sahih Muslim 2609",u:"bukhari:6114"},
+ {t:"Speak good or stay silent",e:"Whoever believes in Allah and the Last Day should say what is good or stay silent, honour his neighbour, and honour his guest.",s:"Sahih al-Bukhari 6018 · Sahih Muslim 47",u:"bukhari:6018"},
+ {t:"Love for your brother what you love for yourself",e:"None of you truly believes until he loves for his brother what he loves for himself.",s:"Sahih al-Bukhari 13 · Sahih Muslim 45",u:"bukhari:13"},
+ {t:"Actions are judged by intentions",e:"Every action is judged by its intention, and everyone gets what they intended.",s:"Sahih al-Bukhari 1 · Sahih Muslim 1907",u:"bukhari:1"},
+ {t:"Etiquette of eating",e:"The Prophet ﷺ told a boy: say Bismillah, eat with your right hand, and eat from what is in front of you.",s:"Sahih al-Bukhari 5376 · Sahih Muslim 2022",u:"bukhari:5376"},
+ {t:"Spread the salam",e:"You will not enter Paradise until you believe, and you will not believe until you love one another. Spread salam among yourselves.",s:"Sahih Muslim 54",u:"muslim:54"},
+ {t:"A smile is charity",e:"Smiling in your brother's face is charity for you.",s:"Jami' at-Tirmidhi 1956 (hasan)",u:"tirmidhi:1956"},
+ {t:"Allah loves gentleness in all matters",e:"Allah is Gentle and loves gentleness in every matter.",s:"Sahih al-Bukhari 6927 · Sahih Muslim 2165",u:"bukhari:6927"},
+ {t:"The best of you are best to their families",e:"The best of you are those who are best to their families, and I am the best of you to my family.",s:"Jami' at-Tirmidhi 3895 (sahih)",u:"tirmidhi:3895"},
+ {t:"Show mercy to the young, respect to the elderly",e:"Whoever does not show mercy to our young and respect to our elders is not one of us.",s:"Jami' at-Tirmidhi 1919",u:"tirmidhi:1919"},
+ {t:"Seek permission three times",e:"Ask permission to enter three times. If you are not given permission, go back.",s:"Sahih al-Bukhari 6245 · Sahih Muslim 2153",u:"bukhari:6245"},
+ {t:"Etiquette of sneezing",e:"When one of you sneezes, say “Alhamdulillah.” The one who hears it replies “Yarhamuk Allah,” and the sneezer answers “Yahdikumullah wa yuslihu balakum.”",s:"Sahih al-Bukhari 6224",u:"bukhari:6224"},
+ {t:"Six rights of a Muslim over another",e:"Return his salam, accept his invitation, give him sincere advice when he asks, reply when he sneezes and praises Allah, visit him when he is sick, and follow his funeral.",s:"Sahih Muslim 2162",u:"muslim:2162"},
+ {t:"Thank people",e:"Whoever does not thank people has not thanked Allah.",s:"Sunan Abi Dawud 4811 · Tirmidhi 1954",u:"abudawud:4811"},
+ {t:"Modesty (haya') is part of faith",e:"Haya' is a branch of iman.",s:"Sahih al-Bukhari 24 · Sahih Muslim 36",u:"bukhari:24"},
+ {t:"Leave what does not concern you",e:"Part of a person's good Islam is leaving what does not concern him.",s:"Jami' at-Tirmidhi 2317 (hasan)",u:"tirmidhi:2317"},
+ {t:"Honour your neighbour",e:"Jibril kept urging me to be good to the neighbour until I thought he would make him an heir.",s:"Sahih al-Bukhari 6014 · Sahih Muslim 2624",u:"bukhari:6014"},
+ {t:"Your mother, your mother, your mother",e:"A man asked who most deserves his good companionship. The Prophet ﷺ said “your mother” three times, then “your father.”",s:"Sahih al-Bukhari 5971 · Sahih Muslim 2548",u:"bukhari:5971"},
+ {t:"The religion is sincere advice",e:"The religion is nasihah: sincerity to Allah, His Book, His Messenger, the leaders of the Muslims and their common people.",s:"Sahih Muslim 55",u:"muslim:55"},
+ {t:"Make things easy, not hard",e:"Make things easy, not difficult. Give good news, and do not drive people away.",s:"Sahih al-Bukhari 69 · Sahih Muslim 1734",u:"bukhari:69"},
+ {t:"Follow a bad deed with a good one",e:"Fear Allah wherever you are, follow a bad deed with a good deed to erase it, and treat people with good character.",s:"Jami' at-Tirmidhi 1987 (hasan)",u:"tirmidhi:1987"},
+ {t:"Good character is heaviest on the Scale",e:"Nothing will weigh heavier on the Scale of the believer on the Day of Judgement than good character.",s:"Jami' at-Tirmidhi 2002 · Abu Dawud 4799",u:"tirmidhi:2002"},
+ {t:"Pay the worker promptly",e:"Give the worker his wage before his sweat dries.",s:"Sunan Ibn Majah 2443 (hasan)",u:"ibnmajah:2443"}
+];
+const D = [
+ {t:"Prayed the five prayers on time",s:"4:103"},
+ {t:"Said Bismillah and ate with my right hand",s:"Bukhari 5376"},
+ {t:"Gave salam first",s:"Muslim 54"},
+ {t:"Spoke good, or stayed silent",s:"Bukhari 6018"},
+ {t:"Held back my anger at least once",s:"3:134"},
+ {t:"Was kind and respectful to my parents",s:"17:23-24"},
+ {t:"Smiled at someone",s:"Tirmidhi 1956"},
+ {t:"Gave some charity, however small",s:"57:7"},
+ {t:"Did not backbite or spread suspicion",s:"49:12"},
+ {t:"Kept a promise or a trust",s:"17:34"},
+ {t:"Thanked someone who helped me",s:"Abu Dawud 4811"},
+ {t:"Read or reflected on some Qur'an",s:"38:29"},
+ {t:"Sought Allah's forgiveness (istighfar)",s:"73:20"},
+ {t:"Checked on a neighbour, relative or someone in need",s:"4:36"}
+];
+const AR="الفاتحة البقرة آل_عمران النساء المائدة الأنعام الأعراف الأنفال التوبة يونس هود يوسف الرعد إبراهيم الحجر النحل الإسراء الكهف مريم طه الأنبياء الحج المؤمنون النور الفرقان الشعراء النمل القصص العنكبوت الروم لقمان السجدة الأحزاب سبأ فاطر يس الصافات ص الزمر غافر فصلت الشورى الزخرف الدخان الجاثية الأحقاف محمد الفتح الحجرات ق الذاريات الطور النجم القمر الرحمن الواقعة الحديد المجادلة الحشر الممتحنة الصف الجمعة المنافقون التغابن الطلاق التحريم الملك القلم الحاقة المعارج نوح الجن المزمل المدثر القيامة الإنسان المرسلات النبأ النازعات عبس التكوير الانفطار المطففين الانشقاق البروج الطارق الأعلى الغاشية الفجر البلد الشمس الليل الضحى الشرح التين العلق القدر البينة الزلزلة العاديات القارعة التكاثر العصر الهمزة الفيل قريش الماعون الكوثر الكافرون النصر المسد الإخلاص الفلق الناس".split(" ").map(s=>s.replace("_"," "));
+const V=[7,286,200,176,120,165,206,75,129,109,123,111,43,52,99,128,111,110,98,135,112,78,118,64,77,227,93,88,69,60,34,30,73,54,45,83,182,88,75,85,54,53,89,59,37,35,38,29,18,45,60,49,62,55,78,96,29,22,24,13,14,11,11,18,12,12,30,52,52,44,28,28,20,56,40,31,50,40,46,42,29,19,36,25,22,17,19,26,30,20,15,21,11,8,8,19,5,8,8,11,11,8,3,9,5,4,7,3,6,3,5,4,5,6];
+const S=[
+["Al-Fatihah","The Opening","Praise, mercy, judgement, and the prayer for guidance"],
+["Al-Baqarah","The Cow","Founding law for the new ummah, heir to Bani Isra'il"],
+["Al Imran","Family of Imran","Steadfastness after Uhud; address to the Christians"],
+["An-Nisa","The Women","Family, inheritance, justice and the weak in society"],
+["Al-Ma'idah","The Table Spread","Fulfilling covenants; completion of the law"],
+["Al-An'am","The Cattle","Tawhid argued against Meccan idolatry"],
+["Al-A'raf","The Heights","History of prophets and the nations that rejected them"],
+["Al-Anfal","Spoils of War","Lessons of Badr; trust and discipline"],
+["At-Tawbah","Repentance","Dissolving treaties with idolaters; exposing hypocrites"],
+["Yunus","Jonah","Revelation, signs, and the possibility of repentance"],
+["Hud","Hud","Warnings through the destroyed nations"],
+["Yusuf","Joseph","Patience and trust through trial to triumph"],
+["Ar-Ra'd","The Thunder","Truth versus falsehood; signs in nature"],
+["Ibrahim","Abraham","Gratitude, Ibrahim's prayer for Mecca"],
+["Al-Hijr","The Rocky Tract","Preservation of the revelation; Iblis's pride"],
+["An-Nahl","The Bee","Blessings of Allah as proof of tawhid"],
+["Al-Isra","The Night Journey","The Isra; moral code; the Quran's authority"],
+["Al-Kahf","The Cave","Four stories of trial: faith, wealth, knowledge, power"],
+["Maryam","Mary","Mercy through the prophets; Maryam and 'Isa"],
+["Ta-Ha","Ta-Ha","Musa's mission as comfort to the Prophet"],
+["Al-Anbiya","The Prophets","The one message of all the prophets"],
+["Al-Hajj","The Pilgrimage","The Ka'bah, Hajj, and permission to fight"],
+["Al-Mu'minun","The Believers","Qualities of the successful believers"],
+["An-Nur","The Light","Laws of modesty and the Light verse"],
+["Al-Furqan","The Criterion","Objections to the Prophet answered; servants of the Most Merciful"],
+["Ash-Shu'ara","The Poets","Prophets rejected by their peoples; revelation is not poetry"],
+["An-Naml","The Ant","Sulayman, Bilqis, and signs of the Creator"],
+["Al-Qasas","The Stories","Musa's early life; Pharaoh's downfall"],
+["Al-'Ankabut","The Spider","Faith is tested; false protectors are a spider's web"],
+["Ar-Rum","The Romans","Prophecy of Roman victory; signs in creation"],
+["Luqman","Luqman","A father's wisdom to his son"],
+["As-Sajdah","The Prostration","Creation, resurrection, and humble believers"],
+["Al-Ahzab","The Confederates","Siege of Medina; the Prophet's household"],
+["Saba","Sheba","Gratitude and ingratitude: Dawud, Sulayman, Saba"],
+["Fatir","The Originator","Allah the Creator; the reciters of the Book"],
+["Ya-Sin","Ya-Sin","Heart of the Quran: messengers, signs, resurrection"],
+["As-Saffat","Those Ranged in Ranks","Angels, prophets, and Ibrahim's sacrifice"],
+["Sad","Sad","Dawud and Sulayman; the arrogance of Iblis"],
+["Az-Zumar","The Groups","Sincere worship; the people led in groups"],
+["Ghafir","The Forgiver","The believer in Pharaoh's court"],
+["Fussilat","Explained in Detail","The Quran's clarity; the senses testify"],
+["Ash-Shura","Consultation","One religion for all prophets; mutual consultation"],
+["Az-Zukhruf","Gold Ornaments","Worldly glitter versus truth"],
+["Ad-Dukhan","The Smoke","The night of revelation; warning of the smoke"],
+["Al-Jathiyah","The Kneeling","Signs ignored; every nation kneeling at judgement"],
+["Al-Ahqaf","The Sand Dunes","'Ad's fate; the jinn who listened"],
+["Muhammad","Muhammad","Fighting the aggressors; the hypocrites' hesitation"],
+["Al-Fath","The Victory","Hudaybiyyah as a clear victory"],
+["Al-Hujurat","The Rooms","Manners of the community and brotherhood"],
+["Qaf","Qaf","Resurrection and the record of deeds"],
+["Adh-Dhariyat","The Scattering Winds","Provision, Ibrahim's guests, purpose of creation"],
+["At-Tur","The Mount","Certainty of the punishment; delights of paradise"],
+["An-Najm","The Star","The Prophet's vision; false goddesses refuted"],
+["Al-Qamar","The Moon","Splitting of the moon; the Quran made easy to remember"],
+["Ar-Rahman","The Most Merciful","Which of your Lord's favours will you deny?"],
+["Al-Waqi'ah","The Inevitable","The three groups on the Day"],
+["Al-Hadid","Iron","Spending in Allah's way; the heart's humility"],
+["Al-Mujadilah","The Pleading Woman","Allah hears; secret counsels"],
+["Al-Hashr","The Exile","Banu Nadir's expulsion; Allah's beautiful names"],
+["Al-Mumtahanah","She Who Is Examined","Loyalty and relations with non-Muslims"],
+["As-Saff","The Ranks","Unity in striving; 'Isa's glad tidings"],
+["Al-Jumu'ah","Friday","The Friday prayer; carrying the Book"],
+["Al-Munafiqun","The Hypocrites","Traits of the hypocrites"],
+["At-Taghabun","Mutual Loss and Gain","The day of reckoning gains and losses"],
+["At-Talaq","Divorce","Laws of divorce; taqwa makes a way out"],
+["At-Tahrim","The Prohibition","The Prophet's household; sincere repentance"],
+["Al-Mulk","The Dominion","Allah's sovereignty; life as a test"],
+["Al-Qalam","The Pen","The Prophet's great character; the garden owners"],
+["Al-Haqqah","The Reality","The Day of Reality; the book in the right hand"],
+["Al-Ma'arij","The Ascending Stairways","Human impatience; traits of those who pray"],
+["Nuh","Noah","Nuh's long da'wah"],
+["Al-Jinn","The Jinn","Jinn who believed upon hearing the Quran"],
+["Al-Muzzammil","The Wrapped One","Night prayer and preparing for the mission"],
+["Al-Muddaththir","The Cloaked One","Arise and warn"],
+["Al-Qiyamah","The Resurrection","Resurrection and the self-reproaching soul"],
+["Al-Insan","Man","Human choice; the reward of the righteous"],
+["Al-Mursalat","Those Sent Forth","Woe that Day to the deniers"],
+["An-Naba","The Great News","Signs of creation and the Day"],
+["An-Nazi'at","Those Who Pull Out","Musa and Pharaoh; the Hour"],
+["'Abasa","He Frowned","The blind man; value of every seeker"],
+["At-Takwir","The Folding Up","Cosmic upheaval; the buried girl"],
+["Al-Infitar","The Cleaving","Recording angels; what deceived you?"],
+["Al-Mutaffifin","The Defrauders","Cheating in measure; 'Illiyyin and Sijjin"],
+["Al-Inshiqaq","The Splitting Open","Toiling toward the Lord"],
+["Al-Buruj","The Constellations","People of the ditch; patience in persecution"],
+["At-Tariq","The Night Comer","Every soul has a guardian"],
+["Al-A'la","The Most High","Purify and remember; the hereafter is better"],
+["Al-Ghashiyah","The Overwhelming","Faces on the Day; reflect on camels and sky"],
+["Al-Fajr","The Dawn","Fallen nations; the soul at peace"],
+["Al-Balad","The City","The steep path: freeing slaves, feeding the needy"],
+["Ash-Shams","The Sun","Purifying the soul; Thamud's she-camel"],
+["Al-Layl","The Night","Two paths: giving versus hoarding"],
+["Ad-Duha","The Morning Light","Your Lord has not forsaken you"],
+["Ash-Sharh","The Opening Up","With hardship comes ease"],
+["At-Tin","The Fig","Best of forms and the lowest of the low"],
+["Al-'Alaq","The Clinging Clot","Read! The first revelation"],
+["Al-Qadr","The Night of Decree","Better than a thousand months"],
+["Al-Bayyinah","The Clear Proof","Pure religion; best and worst of creation"],
+["Az-Zalzalah","The Earthquake","The earth reports every atom's weight"],
+["Al-'Adiyat","The Chargers","Human ingratitude"],
+["Al-Qari'ah","The Striking Calamity","The scales of deeds"],
+["At-Takathur","Competing for More","Rivalry in increase distracts you"],
+["Al-'Asr","Time","Faith, good deeds, truth and patience"],
+["Al-Humazah","The Slanderer","The backbiter and the hoarder"],
+["Al-Fil","The Elephant","Abrahah's army destroyed"],
+["Quraysh","Quraysh","Security of Quraysh; worship the Lord of this House"],
+["Al-Ma'un","Small Kindnesses","Neglect of the orphan and of prayer"],
+["Al-Kawthar","Abundance","Abundance given; pray and sacrifice"],
+["Al-Kafirun","The Disbelievers","To you your religion, to me mine"],
+["An-Nasr","The Help","Victory and people entering Islam in crowds"],
+["Al-Masad","The Palm Fibre","Abu Lahab's end"],
+["Al-Ikhlas","Sincerity","Pure tawhid"],
+["Al-Falaq","The Daybreak","Refuge from outward evils"],
+["An-Nas","Mankind","Refuge from the whisperer within"]];
+const CHRON=[96,68,73,74,1,111,81,87,92,89,93,94,103,100,108,102,107,109,105,113,114,112,53,80,97,91,85,95,106,101,75,104,77,50,90,86,54,38,7,72,36,25,35,19,20,56,26,27,28,17,10,11,12,15,6,37,31,34,39,40,41,42,43,44,45,46,51,88,18,16,71,14,21,23,32,52,67,69,70,78,79,82,84,30,29,83,2,8,3,33,60,4,99,57,47,13,55,76,65,98,59,24,22,63,58,49,66,64,61,62,48,5,9,110];
+const MED=new Set([2,3,4,5,8,9,13,22,24,33,47,48,49,55,57,58,59,60,61,62,63,64,65,66,76,98,99,110]);
+
+/* ============ helpers ============ */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const store={get(k,d){try{const v=localStorage.getItem("dmr_"+k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem("dmr_"+k,JSON.stringify(v))}catch(e){}}};
+const sOf=r=>+String(r).split(":")[0];
+const T=it=>MED.has(sOf(it.r))?"d":"k";                       // Meccan (k) / Medinan (d) by primary verse
+const TN={k:"Meccan",d:"Medinan"};
+const RANK={};CHRON.forEach((s,i)=>RANK[s]=i+1);               // revelation position
+const SN=s=>S[s-1][0];
+const qurl=r=>{const [s,v]=String(r).split(":");return `https://quran.com/${s}/${v}`};
+const refA=(r,cls="ref")=>`<a class="${cls}" href="${qurl(r)}" target="_blank" rel="noopener">${cls==="ref"?SN(sOf(r))+" "+r:r}</a>`;
+const isNo=it=>/^(Do not|Never|Avoid|No one)/i.test(it.t);
+const dkey=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+const todayKey=dkey(new Date());
+const fmtDate=k=>{const [y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString(undefined,{weekday:"short",month:"short",day:"numeric",year:"numeric"})};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const download=(name,data,type)=>{const u=URL.createObjectURL(data instanceof Blob?data:new Blob([data],{type}));const a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove("show"),1900)}
+async function copy(txt){try{await navigator.clipboard.writeText(txt);toast("Copied")}catch(e){const a=document.createElement("textarea");a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand("copy");toast("Copied")}catch(_){toast("Copy is not available here")}a.remove()}}
+const wa=txt=>window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank","noopener");
+const shareText=it=>`📖 ${it.t}\nQur'an ${SN(sOf(it.r))} ${it.r}\n${it.e}\n\nRead it: ${qurl(it.r)}\n— El Haji Musa “Daddy” Reminders`;
+
+let saved=new Set(store.get("saved",[])), done=new Set(store.get("done",[])), daily=store.get("daily",{});
+const setSaved=()=>store.set("saved",[...saved]), setDone=()=>store.set("done",[...done]);
+
+/* ============ theme ============ */
+function applyTheme(t){if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme;const dk=(t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"))==="dark";$("#themeBtn").textContent=dk?"Light mode":"Dark mode"}
+applyTheme(store.get("theme",null));
+$("#themeBtn").onclick=()=>{const cur=document.documentElement.dataset.theme||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");const n=cur==="dark"?"light":"dark";applyTheme(n);store.set("theme",n);drawCard()};
+
+/* ============ tooltip ============ */
+const tip=$("#tip");
+document.addEventListener("mouseover",e=>{const t=e.target.closest("[data-tip]");if(!t){tip.classList.remove("show");return}tip.innerHTML=t.dataset.tip;tip.classList.add("show")});
+document.addEventListener("mousemove",e=>{if(!tip.classList.contains("show"))return;const w=tip.offsetWidth,h=tip.offsetHeight;let x=e.clientX+14,y=e.clientY-h-12;if(x+w>innerWidth-8)x=e.clientX-w-14;if(y<56)y=e.clientY+18;tip.style.left=x+"px";tip.style.top=y+"px"});
+
+/* ============ sources popovers + anchors (Quran Order Map style) ============ */
+const SRC={
+ quran:["Quran.com: Arabic text, translations and tafsir for every verse","https://quran.com"],
+ list:["“100 direct instructions by Allah in the Qur'an for mankind”, a widely circulated list, with its references checked on this page",""],
+ fix:["Correction: #29 originally cited 2:283 for backbiting, which repeated #30. 2:283 is about not concealing testimony.",""],
+ tanzilmeta:["Tanzil, Quran Metadata: surah names and verse counts","https://tanzil.net/docs/quran_metadata"],
+ tanzilorder:["Tanzil, Revelation Order: traditional sequence with Meccan/Medinan type","https://tanzil.net/docs/revelation_order"],
+ orderMap:["Quran Order Map: the structure of the Qur'an, by the same author","https://ihinds.github.io/quran-order-map/"],
+ itqan:["Jalal al-Din as-Suyuti, al-Itqan fi 'Ulum al-Qur'an: Meccan and Medinan characteristics",""],
+ sunnah:["Sunnah.com: Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Jami' at-Tirmidhi, Sunan Ibn Majah","https://sunnah.com"],
+ tasbih:["Sahih Muslim 597 (after prayer), Sahih al-Bukhari 6318 (at bedtime), Sahih Muslim 2702 (istighfar), Sahih al-Bukhari 3293 (tahlil), Qur'an 33:56 (salawat)","https://sunnah.com/muslim:597"]
+};
+$$("[data-src]").forEach(h=>{
+  const items=h.dataset.src.split(",").map(k=>SRC[k]).filter(Boolean);
+  h.setAttribute("tabindex","0");
+  h.insertAdjacentHTML("beforeend",`<i class="src-dot" aria-hidden="true">i</i><span class="srcpop" role="note"><b>Sources</b><ul>${items.map(([t,u])=>`<li>${u?`<a href="${u}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t)}</li>`).join("")}</ul></span>`);
+});
+$$(".sect>h2").forEach(h=>{const id=h.closest(".sect").id;if(!id||id==="overview")return;
+  const a=document.createElement("a");a.className="anchor";a.href="#"+id;a.textContent="#";a.title="Copy link to this section";
+  a.onclick=e=>{e.preventDefault();history.replaceState(null,"","#"+id);copy(location.href.split("#")[0]+"#"+id);document.getElementById(id).scrollIntoView()};
+  h.insertBefore(a,h.querySelector(".src-dot"));});
+
+/* overview part links */
+$("#ovParts").innerHTML=$$(".sect .part").map(p=>{const s=p.closest(".sect"),a=document.querySelector(`#navlist a[href="#${s.id}"]`);return `<li><a href="#${s.id}"><span class="part">${p.textContent}</span>${esc(a?a.textContent:s.id)}</a></li>`}).join("");
+
+/* scrollspy */
+const navLinks=$$("#navlist a"), secMap=new Map(navLinks.map(a=>[a.getAttribute("href").slice(1),a]));
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(a=>a.removeAttribute("aria-current"));const a=secMap.get(e.target.id);if(a){a.setAttribute("aria-current","true");const ul=$("#navlist");ul.scrollLeft=a.offsetLeft-ul.clientWidth/2+a.offsetWidth/2}}})},{rootMargin:"-45% 0px -50% 0px"});
+secMap.forEach((a,id)=>{const el=document.getElementById(id);el&&spy.observe(el)});
+
+/* ============ PART 1 · TODAY ============ */
+function dayIdx(){const d=new Date(),s=new Date(d.getFullYear(),0,0);return (Math.floor((d-s)/864e5)-1+100)%100}
+let current=Q[dayIdx()];
+$("#todayDate").textContent=new Date().toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"});
+function renderToday(){
+  const it=current,t=T(it);
+  $("#todayCard").className="card today "+t;
+  $("#todayCard").innerHTML=`<div class="medal ${t}"><div><small>No.</small><b>${it.n}</b></div></div>
+   <div><div class="eyebrow">${CATS[it.c]} · <span class="chip ${t}">${TN[t]}</span></div><h3>${esc(it.t)}</h3><p class="why">${esc(it.e)}</p>
+   <div class="refs">${refA(it.r)}${(it.a||[]).map(a=>refA(a,"alt")).join("")}</div>${it.x?`<p class="small mut" style="margin:-4px 0 10px">ℹ️ ${esc(it.x)}</p>`:""}
+   <div class="flex"><button class="btn pri" id="tdNext">Another reminder</button><button class="btn" id="tdCopy">Copy</button><button class="btn" id="tdWa">WhatsApp</button><button class="btn" id="tdCard">Make a card</button><button class="btn ${done.has(it.n)?"on":""}" id="tdDone">${done.has(it.n)?"✓ Practising":"I practise this"}</button></div></div>`;
+  $("#tdNext").onclick=()=>{let n;do{n=Q[Math.floor(Math.random()*100)]}while(n===current);current=n;renderToday()};
+  $("#tdCopy").onclick=()=>copy(shareText(it));$("#tdWa").onclick=()=>wa(shareText(it));
+  $("#tdCard").onclick=()=>{$("#cSrc").value="q"+it.n;drawCard();$("#card-sect").scrollIntoView()};
+  $("#tdDone").onclick=()=>{done.has(it.n)?done.delete(it.n):done.add(it.n);setDone();refreshAll()};
+}
+
+/* ============ PART 2 · MUSHAF MAP ============ */
+const bySurah={};Q.forEach(it=>{const s=sOf(it.r);(bySurah[s]=bySurah[s]||[]).push(it)});
+let mapOrder="mushaf", mapSel=null;
+$("#mapStat").textContent=`${Object.keys(bySurah).length} surahs cited · ${Q.filter(i=>T(i)==="k").length} Meccan, ${Q.filter(i=>T(i)==="d").length} Medinan instructions`;
+function renderMap(){
+  const order=mapOrder==="mushaf"?Array.from({length:114},(_,i)=>i+1):CHRON;
+  const mx=Math.max(...Object.values(bySurah).map(a=>a.length));
+  $("#spine").innerHTML=order.map(s=>{const n=(bySurah[s]||[]).length,t=MED.has(s)?"d":"k";
+    const h=n?Math.max(10,n/mx*100):4;
+    return `<i class="${n?t:"z"} ${mapSel===s?"sel":""}" style="height:${h}%" data-s="${s}" data-tip="<b>${s}. ${esc(SN(s))}</b> · ${AR[s-1]}<br>${TN[t]} · ${V[s-1]} verses · revealed #${RANK[s]}<br>${n?n+" instruction"+(n>1?"s":"")+": "+bySurah[s].map(i=>"#"+i.n).join(", "):"Not cited in the 100"}"></i>`}).join("");
+  $("#axL").textContent=mapOrder==="mushaf"?"1 · Al-Fatihah":"First revealed · Al-'Alaq";
+  $("#axR").textContent=mapOrder==="mushaf"?"114 · An-Nas":"Last revealed · An-Nasr";
+  renderMapDetail();
+}
+function exList(items){return `<ul class="ex">${items.map(it=>`<li><a class="ref" href="${qurl(it.r)}" target="_blank" rel="noopener">${it.r}</a><span><b>#${it.n} ${esc(it.t)}.</b> ${esc(it.e)} <a href="#i${it.n}" class="jump" data-goto="${it.n}">in list →</a></span></li>`).join("")}</ul>`}
+function renderMapDetail(){
+  const s=mapSel||2, t=MED.has(s)?"d":"k", items=bySurah[s]||[];
+  const d=$("#mapDetail");d.dataset.t=t;
+  d.innerHTML=`<div class="eyebrow">${mapSel?"Selected":"Most cited"} · Surah ${s} · <span class="chip ${t}">${TN[t]}</span> · ${V[s-1]} verses · revealed #${RANK[s]}</div>
+   <h3>${esc(SN(s))} <span class="ar">${AR[s-1]}</span> <span class="mean">· ${esc(S[s-1][1])}</span></h3>
+   <p class="frame">${esc(S[s-1][2])}.</p>${items.length?exList(items):`<p class="frame">None of the 100 instructions takes its main verse from this surah.</p>`}`;
+}
+$("#spine").onclick=e=>{const b=e.target.closest("i[data-s]");if(!b)return;mapSel=+b.dataset.s;renderMap()};
+$$("[data-mo]").forEach(b=>b.onclick=()=>{mapOrder=b.dataset.mo;$$("[data-mo]").forEach(x=>x.setAttribute("aria-pressed",x===b));renderMap()});
+
+/* ============ PART 3 · MECCA & MEDINA ============ */
+let wSel=null;
+function renderContrast(){
+  const card=t=>{const items=Q.filter(i=>T(i)===t),cats={};items.forEach(i=>cats[i.c]=(cats[i.c]||0)+1);
+    const top=Object.entries(cats).sort((a,b)=>b[1]-a[1]).slice(0,3).map(([c,n])=>`${CATS[c]} (${n})`).join(", ");
+    const surahs=[...new Set(items.map(i=>sOf(i.r)))].length;
+    const ex=t==="k"?[Q[5],Q[73]]:[Q[26],Q[61]];
+    return `<div class="cc ${t}"><h3>${t==="k"?"Meccan: the believer":"Medinan: the community"}</h3><div class="when">${t==="k"?"c. 610–622 CE":"622–632 CE"} · instructions from ${surahs} ${TN[t]} surahs</div>
+     <div class="bigs"><div><b>${items.length}</b><span class="lab">instructions</span></div><div><b>${items.filter(isNo).length}</b><span class="lab">prohibitions</span></div><div><b>${items.filter(i=>!isNo(i)).length}</b><span class="lab">commands</span></div></div>
+     <dl><dt>Top themes</dt><dd>${top}</dd>
+     ${ex.map(i=>`<dt>Example</dt><dd><b><a class="ref" href="${qurl(i.r)}" target="_blank" rel="noopener">${i.r}</a></b> ${esc(i.t)}: ${esc(i.e)}</dd>`).join("")}</dl></div>`};
+  $("#contrast").innerHTML=card("k")+card("d");
+  $("#waffle").innerHTML=Q.map(it=>`<button class="${T(it)} ${wSel===it.n?"sel":""}" data-n="${it.n}" data-tip="<b>#${it.n} ${esc(it.t)}</b><br>${SN(sOf(it.r))} ${it.r} · ${TN[T(it)]}">${it.n}</button>`).join("");
+  const it=Q[(wSel||current.n)-1],t=T(it),d=$("#wDetail");d.dataset.t=t;
+  d.innerHTML=`<div class="eyebrow">#${it.n} · ${CATS[it.c]} · <span class="chip ${t}">${TN[t]}</span></div><h3>${esc(it.t)}</h3>${exList([it])}`;
+}
+$("#waffle").onclick=e=>{const b=e.target.closest("button[data-n]");if(!b)return;wSel=+b.dataset.n;renderContrast()};
+
+/* ============ PART 4 · THEMES ============ */
+let tMode="type", tSel=null;
+function renderThemes(){
+  const max=Math.max(...Object.keys(CATS).map(c=>Q.filter(i=>i.c===c).length));
+  $("#themeLegend").innerHTML=tMode==="type"?`<span><i class="dot" style="background:var(--mecca)"></i>Meccan</span><span><i class="dot" style="background:var(--medina)"></i>Medinan</span>`
+    :`<span><i class="dot" style="background:var(--ink)"></i>Command</span><span><i class="dot seg-p" style="border-radius:2px"></i>Prohibition</span>`;
+  const rows=Object.keys(CATS).map(c=>({c,items:Q.filter(i=>i.c===c)})).sort((a,b)=>b.items.length-a.items.length);
+  $("#themes").innerHTML=rows.map(({c,items})=>{
+    const parts=tMode==="type"?[["k","seg-k",items.filter(i=>T(i)==="k")],["d","seg-d",items.filter(i=>T(i)==="d")]]
+                              :[["c","seg-c",items.filter(i=>!isNo(i))],["p","seg-p",items.filter(isNo)]];
+    return `<div class="blk"><div class="blk-l"><b>${CATS[c]}</b><br>${items.length} instructions</div>
+      <div class="bar" style="width:${items.length/max*100}%">${parts.filter(p=>p[2].length).map(([k,cls,arr])=>`<button class="${cls}" style="flex:${arr.length}" aria-pressed="${tSel===c+":"+k}" data-k="${c}:${k}" data-tip="<b>${CATS[c]}</b><br>${arr.length} ${{k:"Meccan",d:"Medinan",c:"commands",p:"prohibitions"}[k]}">${arr.length}</button>`).join("")}</div></div>`}).join("");
+  const d=$("#tDetail");
+  if(!tSel){d.dataset.t="k";const tot=Q.filter(isNo).length;d.innerHTML=`<div class="eyebrow">Overview</div><h3>${100-tot} commands, ${tot} prohibitions</h3><p class="frame">Character &amp; Conduct is the largest theme. Most money, justice and family instructions come from Medinan surahs, while speech and humility are spread across both periods. Tap a segment to see the instructions in it.</p>`;return}
+  const [c,k]=tSel.split(":"),items=Q.filter(i=>i.c===c&&(k==="k"?T(i)==="k":k==="d"?T(i)==="d":k==="c"?!isNo(i):isNo(i)));
+  d.dataset.t=k==="d"?"d":"k";
+  d.innerHTML=`<div class="eyebrow">${CATS[c]} · ${{k:"from Meccan surahs",d:"from Medinan surahs",c:"commands",p:"prohibitions"}[k]}</div><h3>${items.length} instruction${items.length>1?"s":""}</h3>${exList(items)}`;
+}
+$("#themes").onclick=e=>{const b=e.target.closest("button[data-k]");if(!b)return;tSel=tSel===b.dataset.k?null:b.dataset.k;renderThemes()};
+$$("[data-tm]").forEach(b=>b.onclick=()=>{tMode=b.dataset.tm;tSel=null;$$("[data-tm]").forEach(x=>x.setAttribute("aria-pressed",x===b));renderThemes()});
+
+/* ============ PART 5 · THE LIST ============ */
+let arr="num", flt="all";
+const FILTERS=[["all","All",()=>true],["k","Meccan",i=>T(i)==="k"],["d","Medinan",i=>T(i)==="d"],["done","Practising",i=>done.has(i.n)],["saved","Saved",i=>saved.has(i.n)]];
+function renderFilters(){$("#fltSeg").innerHTML=FILTERS.map(([k,l,f])=>`<button data-f="${k}" aria-pressed="${flt===k}">${l} <span class="cnt">${Q.filter(f).length}</span></button>`).join("")}
+$("#fltSeg").onclick=e=>{const b=e.target.closest("button");if(!b)return;flt=b.dataset.f;renderFilters();renderList()};
+$("#arrSeg").onclick=e=>{const b=e.target.closest("button");if(!b)return;arr=b.dataset.a;$$("#arrSeg button").forEach(x=>x.setAttribute("aria-pressed",x===b));renderList()};
+$("#q").oninput=()=>renderList();
+function rowHTML(it){const t=T(it),s=sOf(it.r);
+  return `<div class="row ${done.has(it.n)?"done":""}" id="i${it.n}"><span class="num">${it.n}</span>
+   <div class="name"><span class="ttl">${esc(it.t)}</span> <span class="mean">· ${CATS[it.c]}</span>
+    <div class="th">${esc(it.e)}</div>
+    <div class="acts"><button class="btn sm ${done.has(it.n)?"on":""}" data-act="done" data-n="${it.n}">${done.has(it.n)?"✓ Practising":"Practising"}</button><button class="btn sm star ${saved.has(it.n)?"on":""}" data-act="save" data-n="${it.n}">${saved.has(it.n)?"★ Saved":"☆ Save"}</button><button class="btn sm" data-act="wa" data-n="${it.n}">Share</button><button class="btn sm" data-act="card" data-n="${it.n}">Card</button><button class="btn sm" data-act="reflect" data-n="${it.n}">Reflect</button></div></div>
+   <div class="meta"><span class="chip ${t}">${TN[t]}</span>${refA(it.r)}<span class="ar" style="font-size:17px;margin:0">${AR[s-1]}</span>${it.a&&it.a.length?`<span class="rel">also ${it.a.map(a=>refA(a,"x")).join(", ")}</span>`:""}</div></div>
+   ${it.x?`<div class="conn fix"><b>${it.n===29?"Corrected":"Note"}:</b> ${esc(it.x)}</div>`:""}`}
+function renderList(){
+  const q=$("#q").value.trim().toLowerCase(), f=FILTERS.find(x=>x[0]===flt)[2];
+  let items=Q.filter(f).filter(it=>!q||q.split(/\s+/).every(w=>(it.n+" "+it.t+" "+it.e+" "+it.r+" "+(it.a||[]).join(" ")+" "+CATS[it.c]+" "+SN(sOf(it.r))+" "+TN[T(it)]).toLowerCase().includes(w)));
+  $("#tstat").textContent=`Showing ${items.length} of 100`;
+  if(!items.length){$("#list").innerHTML=`<div class="empty">No instructions match. Try another word or filter.</div>`;return}
+  let html="";
+  if(arr==="num"){html=`<div class="group">${items.map(rowHTML).join("")}</div>`}
+  else if(arr==="theme"){Object.keys(CATS).forEach(c=>{const g=items.filter(i=>i.c===c);if(!g.length)return;
+    html+=`<div class="group"><div class="ghead"><span class="eyebrow">Theme · ${g.length}</span><h3>${CATS[c]}</h3></div>${g.map(rowHTML).join("")}</div>`})}
+  else{const groups={};items.forEach(i=>(groups[sOf(i.r)]=groups[sOf(i.r)]||[]).push(i));
+    const keys=Object.keys(groups).map(Number).sort((a,b)=>arr==="mushaf"?a-b:RANK[a]-RANK[b]);
+    keys.forEach(s=>{const t=MED.has(s)?"d":"k";html+=`<div class="group"><div class="ghead"><span class="eyebrow">Surah ${s} · revealed #${RANK[s]} · ${V[s-1]} verses</span><h3>${esc(SN(s))} <span class="ar">${AR[s-1]}</span> <span class="mean">· ${esc(S[s-1][1])}</span></h3><span class="chip ${t}">${TN[t]}</span></div>
+      <div class="pair"><div class="pair-note">${esc(S[s-1][2])}</div>${groups[s].sort((a,b)=>sOf(a.r)-sOf(b.r)||+a.r.split(":")[1].split("-")[0]-+b.r.split(":")[1].split("-")[0]).map(rowHTML).join("")}</div></div>`})}
+  $("#list").innerHTML=html;
+}
+document.addEventListener("click",e=>{
+  const g=e.target.closest("[data-goto]");if(g){e.preventDefault();flt="all";$("#q").value="";renderFilters();renderList();const el=$("#i"+g.dataset.goto);el&&el.scrollIntoView({block:"center"});el&&(el.style.outline="2px solid var(--accent)",setTimeout(()=>el.style.outline="",1600));return}
+  const b=e.target.closest("[data-act]");if(!b)return;const n=+b.dataset.n,it=Q[n-1];
+  switch(b.dataset.act){
+    case"done":done.has(n)?done.delete(n):(done.add(n),toast("May Allah make it easy for you"));setDone();refreshAll();break;
+    case"save":saved.has(n)?saved.delete(n):saved.add(n);setSaved();refreshAll();break;
+    case"wa":wa(shareText(it));break;
+    case"card":$("#cSrc").value="q"+n;drawCard();$("#card-sect").scrollIntoView();break;
+    case"reflect":$("#jnSel").value="q"+n;renderJournal();$("#journal-sect").scrollIntoView();setTimeout(()=>$("#jnText").focus({preventScroll:true}),400);break;
+  }
+});
+
+/* ============ PART 6 · ADAB ============ */
+$("#adab").innerHTML=H.map((h,i)=>`<div class="lk"><div class="lk-h">${i+1}. ${esc(h.t)}</div><p class="lk-q">${esc(h.e)}</p>
+  <div class="lk-n"><a href="https://sunnah.com/${h.u}" target="_blank" rel="noopener">${esc(h.s)} ↗</a><span class="flex"><button class="btn sm" data-h="${i}" data-hx="copy">Copy</button><button class="btn sm" data-h="${i}" data-hx="wa">Share</button><button class="btn sm" data-h="${i}" data-hx="card">Card</button></span></div></div>`).join("");
+const hText=h=>`🤲 ${h.t}\n${h.e}\n(${h.s})\nhttps://sunnah.com/${h.u}\n— El Haji Musa “Daddy” Reminders`;
+$("#adab").onclick=e=>{const b=e.target.closest("[data-hx]");if(!b)return;const i=+b.dataset.h,h=H[i];
+  if(b.dataset.hx==="copy")copy(hText(h));else if(b.dataset.hx==="wa")wa(hText(h));else{$("#cSrc").value="h"+i;drawCard();$("#card-sect").scrollIntoView()}};
+
+/* ============ PART 7 · DAILY ============ */
+const tDone=()=>new Set(daily[todayKey]||[]);
+function streak(){let s=0;const d=new Date();for(let i=0;i<3650;i++){const full=(daily[dkey(d)]||[]).length>=D.length;if(full)s++;else if(i>0)break;d.setDate(d.getDate()-1)}return s}
+function renderDaily(){
+  const t=tDone();
+  $("#checks").innerHTML=D.map((x,i)=>`<label class="check"><input type="checkbox" data-i="${i}" ${t.has(i)?"checked":""}><span>${esc(x.t)}<small>${/^\d/.test(x.s)?`<a href="${qurl(x.s.split("-")[0])}" target="_blank" rel="noopener" style="color:inherit">Qur'an ${x.s}</a>`:esc(x.s)}</small></span></label>`).join("");
+  $("#dDone").textContent=t.size;$("#dTot").textContent=D.length;$("#dStreak").textContent=streak();$("#dBar").style.width=t.size/D.length*100+"%";
+  const end=new Date();end.setHours(0,0,0,0);const first=new Date(end);first.setDate(first.getDate()-first.getDay()-7*19);let c="";
+  for(let d=new Date(first);d<=end;d.setDate(d.getDate()+1)){const k=dkey(d),n=(daily[k]||[]).length,lv=n?Math.min(4,Math.ceil(n/D.length*4)):0;c+=`<i class="${lv?"h"+lv:""} ${k===todayKey?"now":""}" data-tip="<b>${fmtDate(k)}</b><br>${n} of ${D.length} adab items"></i>`}
+  $("#heat").innerHTML=c;
+}
+$("#checks").onchange=e=>{const i=+e.target.dataset.i,t=tDone();e.target.checked?t.add(i):t.delete(i);daily[todayKey]=[...t];const ks=Object.keys(daily).sort();while(ks.length>400)delete daily[ks.shift()];store.set("daily",daily);if(t.size===D.length)toast("Masha'Allah, every item done today");renderDaily();renderProgress()};
+$("#dClear").onclick=()=>{daily[todayKey]=[];store.set("daily",daily);renderDaily();renderProgress()};
+
+/* ============ PART 8 · JOURNEY ============ */
+let jSel=null;
+function renderJourney(){
+  const j=store.get("journey",null);
+  if(!j){$("#jMain").innerHTML=`<span class="lab">Not started</span><h3>One instruction a day, for 100 days</h3><p class="small mut">Day 1 is “${esc(Q[0].t)}” and day 100 is “${esc(Q[99].t)}”. Missed days stay open so you can catch up.</p><button class="btn pri" id="jStart">Begin today, bismillah</button>`;
+    $("#jStart").onclick=()=>{store.set("journey",{start:todayKey,done:[]});renderJourney();renderProgress()};
+    $("#jGrid").innerHTML=Q.map(it=>`<button disabled>${it.n}</button>`).join("");$("#jStat").textContent="";return}
+  const day=Math.min(100,Math.floor((new Date(todayKey)-new Date(j.start))/864e5)+1),show=jSel||day,it=Q[show-1],t=T(it),isD=j.done.includes(show);
+  $("#jMain").className="card "+t;
+  $("#jMain").innerHTML=`<span class="lab">Day ${show} of 100${show===day?" · today":""}</span><h3>${esc(it.t)}</h3><p class="small">${esc(it.e)}</p><div class="refs">${refA(it.r)}${(it.a||[]).map(a=>refA(a,"alt")).join("")}</div>
+   <p class="small mut" style="border-left:3px solid var(--line);padding-left:10px">Reflect: where in my day can I live “${esc(it.t.toLowerCase())}”?</p>
+   <div class="flex"><button class="btn ${isD?"on":"pri"}" id="jDone" ${show>day?"disabled":""}>${isD?"✓ Completed":"Mark day "+show+" complete"}</button><button class="btn" id="jRef">Write a reflection</button><button class="btn" id="jWa">Share</button>${jSel&&jSel!==day?`<button class="btn" id="jBack">Back to today</button>`:""}</div>`;
+  $("#jDone").onclick=()=>{const s=new Set(j.done);s.has(show)?s.delete(show):(s.add(show),toast("Day "+show+" complete. May Allah accept it."));j.done=[...s];store.set("journey",j);renderJourney();renderProgress()};
+  $("#jRef").onclick=()=>{$("#jnSel").value="q"+it.n;renderJournal();$("#journal-sect").scrollIntoView()};
+  $("#jWa").onclick=()=>wa(`Day ${show}/100 of my reminders journey\n\n`+shareText(it));
+  $("#jBack")&&($("#jBack").onclick=()=>{jSel=null;renderJourney()});
+  $("#jGrid").innerHTML=Q.map(q=>`<button class="${j.done.includes(q.n)?"dn "+T(q):""} ${q.n===day?"now":""} ${q.n===show&&jSel?"sel":""}" data-n="${q.n}" ${q.n>day?"disabled":""} data-tip="<b>Day ${q.n}</b><br>${esc(q.t)}">${q.n}</button>`).join("");
+  const miss=Array.from({length:day-1},(_,i)=>i+1).filter(n=>!j.done.includes(n)).length;
+  $("#jStat").textContent=`${j.done.length} done · started ${fmtDate(j.start)}${miss?` · ${miss} to catch up`:""}`;
+}
+$("#jGrid").onclick=e=>{const b=e.target.closest("button[data-n]");if(!b||b.disabled)return;jSel=+b.dataset.n;renderJourney()};
+$("#jRestart").onclick=()=>{if(store.get("journey",null)&&!confirm("Restart the journey from today? Completed days will be cleared."))return;store.set("journey",{start:todayKey,done:[]});jSel=null;renderJourney();renderProgress()};
+
+/* ============ PART 9 · PRACTICE ============ */
+let pMode="quiz",quiz=null,fc={deck:[],i:0};
+$("#pCat").innerHTML+=Object.keys(CATS).map(c=>`<option value="${c}">${CATS[c]}</option>`).join("");
+const pool=()=>{const c=$("#pCat").value;return Q.filter(i=>c==="all"||i.c===c)};
+function newQuiz(){const type=$("#pType").value;
+  quiz={type,i:0,score:0,ans:false,qs:shuffle(pool()).slice(0,10).map(it=>{const seen=new Set([it.r]),w=[];for(const o of shuffle(Q)){if(seen.has(o.r))continue;seen.add(o.r);w.push(o);if(w.length===3)break}return{it,opts:shuffle([it,...w])}})};renderPractice()}
+function renderPractice(){
+  if(pMode==="flash")return renderFlash();
+  if(!quiz)return newQuiz();
+  const N=quiz.qs.length;
+  if(quiz.i>=N){$("#pBox").className="card";$("#pBox").innerHTML=`<span class="lab">Result</span><h3 style="font-size:34px">${quiz.score} / ${N}</h3><p>${quiz.score>=9?"Masha'Allah, excellent.":quiz.score>=6?"Well done. Keep going.":"A good start. Try the flashcards, then take the quiz again."}</p><button class="btn pri" id="pAgain">New quiz</button>`;$("#pAgain").onclick=newQuiz;renderPSide();return}
+  const q=quiz.qs[quiz.i],t=quiz.type;$("#pBox").className="card "+T(q.it);
+  $("#pBox").innerHTML=`<span class="lab">Question ${quiz.i+1} of ${N} · score ${quiz.score}</span><p class="small mut" style="margin:8px 0 0">${t==="ref"?"Which verse contains this instruction?":"Which instruction comes from this verse?"}</p>
+   <h3>${t==="ref"?esc(q.it.t):"Qur'an "+esc(SN(sOf(q.it.r)))+" "+q.it.r}</h3><div id="pOpts">${q.opts.map((o,k)=>`<button class="opt" data-k="${k}">${t==="ref"?esc(SN(sOf(o.r)))+" "+o.r:esc(o.t)}</button>`).join("")}</div><div id="pFb"></div>`;
+  $("#pOpts").onclick=e=>{const b=e.target.closest(".opt");if(!b||quiz.ans)return;quiz.ans=true;const ok=q.opts[+b.dataset.k].r===q.it.r;if(ok)quiz.score++;
+    $$("#pOpts .opt").forEach((x,k)=>{x.disabled=true;if(q.opts[k].r===q.it.r){x.classList.add("ok");x.innerHTML="✓ "+x.innerHTML}});if(!ok){b.classList.add("no");b.innerHTML="✗ "+b.innerHTML}
+    $("#pFb").innerHTML=`<p class="small" style="margin:10px 0"><b>${ok?"Correct.":"Not quite."}</b> #${q.it.n} ${esc(q.it.t)}: <a class="ref" href="${qurl(q.it.r)}" target="_blank" rel="noopener">${q.it.r}</a>. ${esc(q.it.e)}</p><button class="btn pri" id="pNext">${quiz.i+1<N?"Next question →":"See result"}</button>`;
+    $("#pNext").onclick=()=>{quiz.i++;quiz.ans=false;if(quiz.i>=N){const h=store.get("quiz",[]);h.push({s:quiz.score,d:todayKey,t:quiz.type});store.set("quiz",h.slice(-100));renderProgress()}renderPractice()}};
+  renderPSide();
+}
+function renderPSide(){const h=store.get("quiz",[]);
+  $("#pSide").innerHTML=`<h3>Your scores</h3><div class="kpis" style="grid-template-columns:repeat(3,1fr)"><div class="kpi"><b>${h.length}</b><span>quizzes</span></div><div class="kpi"><b>${h.length?Math.max(...h.map(x=>x.s)):"—"}</b><span>best</span></div><div class="kpi"><b>${h.length?(h.reduce((a,b)=>a+b.s,0)/h.length).toFixed(1):"—"}</b><span>average</span></div></div>
+   <p class="small mut">“Find the verse” shows an instruction and asks for its reference. “Name the instruction” works the other way round. Choose a theme above to focus your practice.</p><button class="btn sm" id="pRe">Restart quiz</button>`;$("#pRe").onclick=newQuiz}
+function renderFlash(){if(!fc.deck.length)fc={deck:pool(),i:0};const it=fc.deck[fc.i],t=T(it);
+  $("#pBox").className="card";
+  $("#pBox").innerHTML=`<div class="flash" id="fcCard"><div class="in"><div class="f ${t}"><span class="lab">#${it.n} · ${CATS[it.c]}</span><h3>${esc(it.t)}</h3><span class="small mut">Tap to reveal the verse</span></div>
+    <div class="b"><span class="lab">${esc(SN(sOf(it.r)))} ${it.r} · ${TN[t]}</span><p class="small" style="margin:10px 0">${esc(it.e)}</p><a class="ref" href="${qurl(it.r)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Read on Quran.com ↗</a></div></div></div>
+   <div class="flex" style="justify-content:space-between"><button class="btn" id="fP">← Previous</button><span class="lab">${fc.i+1} / ${fc.deck.length}</span><button class="btn" id="fN">Next →</button></div>
+   <div class="flex" style="margin-top:10px"><button class="btn sm" id="fS">Shuffle</button><button class="btn sm" id="fO">In order</button><button class="btn sm ${done.has(it.n)?"on":""}" id="fD">${done.has(it.n)?"✓ Practising":"Practising"}</button></div>`;
+  $("#fcCard").onclick=()=>$("#fcCard").classList.toggle("flip");
+  $("#fP").onclick=()=>{fc.i=(fc.i-1+fc.deck.length)%fc.deck.length;renderFlash()};$("#fN").onclick=()=>{fc.i=(fc.i+1)%fc.deck.length;renderFlash()};
+  $("#fS").onclick=()=>{fc={deck:shuffle(pool()),i:0};renderFlash()};$("#fO").onclick=()=>{fc={deck:pool(),i:0};renderFlash()};
+  $("#fD").onclick=()=>{done.has(it.n)?done.delete(it.n):done.add(it.n);setDone();refreshAll()};
+  $("#pSide").innerHTML=`<h3>Flashcards</h3><p class="small mut">Tap a card to flip it. On a computer, the ← and → keys move between cards and the space bar flips them. This deck has ${fc.deck.length} cards, and you are practising ${fc.deck.filter(i=>done.has(i.n)).length} of them.</p>`}
+$("#pMode").onclick=e=>{const b=e.target.closest("button");if(!b)return;pMode=b.dataset.m;$$("#pMode button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("#pType").hidden=pMode!=="quiz";if(pMode==="flash")fc.deck=[];renderPractice()};
+$("#pType").onchange=newQuiz;$("#pCat").onchange=()=>pMode==="quiz"?newQuiz():(fc.deck=[],renderFlash());
+
+/* ============ PART 10 · TASBIH ============ */
+const TP=[
+ {l:"SubhanAllah ×33 · after prayer",ar:"سُبْحَانَ ٱللَّٰهِ",n:33,s:"Sahih Muslim 597: SubhanAllah, Alhamdulillah and Allahu Akbar, 33 times each after prayer"},
+ {l:"Alhamdulillah ×33 · after prayer",ar:"ٱلْحَمْدُ لِلَّٰهِ",n:33,s:"Sahih Muslim 597"},
+ {l:"Allahu Akbar ×33 · after prayer",ar:"ٱللَّٰهُ أَكْبَرُ",n:33,s:"Sahih Muslim 597. At bedtime it is 34 (Sahih al-Bukhari 6318)"},
+ {l:"Astaghfirullah ×100",ar:"أَسْتَغْفِرُ ٱللَّٰهَ",n:100,s:"The Prophet ﷺ sought forgiveness 100 times a day (Sahih Muslim 2702)"},
+ {l:"La ilaha illallah ×100",ar:"لَا إِلَٰهَ إِلَّا ٱللَّٰهُ",n:100,s:"Sahih al-Bukhari 3293 · Sahih Muslim 2691"},
+ {l:"Salawat on the Prophet ﷺ",ar:"ٱللَّٰهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ",n:100,s:"Qur'an 33:56"},
+ {l:"Free count",ar:"",n:0,s:"Count anything you like"}];
+let tp=store.get("tpreset",0),tc=0;
+$("#tPreset").innerHTML=TP.map((p,i)=>`<option value="${i}">${p.l}</option>`).join("");$("#tPreset").value=tp;
+function renderTasbih(){const p=TP[tp],tas=store.get("tasbih",{});
+  $("#tAr").textContent=p.ar;$("#tSrc").textContent=p.s;$("#tCount").textContent=tc;$("#tOf").textContent=p.n?"of "+p.n:"tap to count";$("#tRing").style.width=p.n?Math.min(100,tc/p.n*100)+"%":"0";
+  $("#tToday").textContent=(tas[todayKey]||0).toLocaleString();$("#tAll").textContent=Object.values(tas).reduce((a,b)=>a+b,0).toLocaleString();
+  const days=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);days.push(dkey(d))}const mx=Math.max(1,...days.map(k=>tas[k]||0));
+  $("#tChart").innerHTML=`<div class="vbars">${days.map(k=>`<i style="height:${(tas[k]||0)/mx*100}%" data-tip="<b>${fmtDate(k)}</b><br>${(tas[k]||0).toLocaleString()} dhikr"></i>`).join("")}</div><div class="vlab">${days.map((k,i)=>`<span>${i%2?"":+k.slice(8)}</span>`).join("")}</div>`}
+function tasTap(dl=1){if(dl<0&&!tc)return;tc+=dl;const tas=store.get("tasbih",{});tas[todayKey]=Math.max(0,(tas[todayKey]||0)+dl);store.set("tasbih",tas);const p=TP[tp];
+  if(dl>0&&p.n&&tc===p.n){toast(`${p.n} reached. Masha'Allah`);$("#tVib").checked&&navigator.vibrate&&navigator.vibrate([80,60,80])}else if(dl>0&&$("#tVib").checked&&navigator.vibrate)navigator.vibrate(8);renderTasbih()}
+$("#tBtn").onclick=()=>tasTap(1);$("#tMinus").onclick=()=>tasTap(-1);$("#tReset").onclick=()=>{tc=0;renderTasbih()};
+$("#tPreset").onchange=e=>{tp=+e.target.value;store.set("tpreset",tp);tc=0;renderTasbih()};
+document.addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName))return;
+  const inView=id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top<innerHeight*.6&&r.bottom>innerHeight*.3};
+  if(inView("tasbih-sect")&&(e.code==="Space"||e.code==="Enter")){e.preventDefault();tasTap(1)}
+  else if(inView("practice-sect")&&pMode==="flash"){if(e.key==="ArrowRight")$("#fN").click();if(e.key==="ArrowLeft")$("#fP").click();if(e.code==="Space"){e.preventDefault();$("#fcCard").classList.toggle("flip")}}});
+
+/* ============ PART 11 · CARD MAKER ============ */
+$("#cSrc").innerHTML=`<optgroup label="Qur'an · 100 instructions">${Q.map(i=>`<option value="q${i.n}">#${i.n} ${esc(i.t)}</option>`).join("")}</optgroup><optgroup label="Prophetic adab">${H.map((h,i)=>`<option value="h${i}">${esc(h.t)}</option>`).join("")}</optgroup>`;
+const CT={navy:{b1:"#0f2b4c",b2:"#16406f",ink:"#f3f6fa",sub:"#b9c7d8",acc:"#e6b866",dot:"rgba(255,255,255,.06)"},
+          paper:{b1:"#f5f7f8",b2:"#eef2f4",ink:"#18242c",sub:"#5b6b76",acc:"#1f4f8f",dot:"rgba(31,79,143,.06)"},
+          night:{b1:"#0f161b",b2:"#162028",ink:"#e4ebef",sub:"#97a7b2",acc:"#e2a856",dot:"rgba(255,255,255,.05)"}};
+function wrapT(ctx,text,w){const ws=text.split(/\s+/),out=[];let l="";for(const x of ws){const t=l?l+" "+x:x;if(ctx.measureText(t).width>w&&l){out.push(l);l=x}else l=t}if(l)out.push(l);return out}
+function cardItem(){const v=$("#cSrc").value;if(v[0]==="q"){const it=Q[+v.slice(1)-1];return{k:`Qur'anic instruction #${it.n} · ${CATS[it.c]}`,t:it.t,b:it.e,r:`Qur'an · ${SN(sOf(it.r))} ${it.r}`,u:"quran.com/"+it.r.replace(":","/")}}
+  const h=H[+v.slice(1)];return{k:"Prophetic adab",t:h.t,b:h.e,r:h.s,u:"sunnah.com/"+h.u}}
+async function drawCard(){
+  try{await Promise.all(["600 60px Literata","400 30px Literata","400 40px Amiri","600 30px 'IBM Plex Sans Condensed'"].map(f=>document.fonts.load(f)))}catch(e){}
+  const cv=$("#cv"),x=cv.getContext("2d"),sz=$("#cSize").value,C=CT[$("#cTheme").value],it=cardItem();
+  const W=sz==="wide"?1600:1080,H2=sz==="story"?1920:sz==="wide"?900:1080;cv.width=W;cv.height=H2;
+  const g=x.createLinearGradient(0,0,W,H2);g.addColorStop(0,C.b1);g.addColorStop(1,C.b2);x.fillStyle=g;x.fillRect(0,0,W,H2);
+  x.fillStyle=C.dot;for(let y=20;y<H2;y+=38)for(let i=20+((y/38)%2)*19;i<W;i+=38){x.beginPath();x.arc(i,y,2.2,0,7);x.fill()}
+  const pad=W*.085,mw=W-pad*2;x.strokeStyle=C.acc;x.globalAlpha=.45;x.lineWidth=2.5;x.strokeRect(pad*.45,pad*.45,W-pad*.9,H2-pad*.9);x.globalAlpha=1;x.textAlign="center";
+  x.fillStyle=C.acc;x.font=`400 ${Math.round(W*.042)}px Amiri`;x.fillText("بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",W/2,pad*1.4);
+  x.fillStyle=C.sub;x.font=`600 ${Math.round(W*.021)}px 'IBM Plex Sans Condensed'`;x.fillText("EL HAJI MUSA “DADDY” REMINDERS",W/2,pad*1.4+W*.048);
+  const ts=Math.round(W*(sz==="wide"?.048:.064)),bs=Math.round(W*(sz==="wide"?.023:.031));
+  x.font=`600 ${ts}px Literata`;const tl=wrapT(x,it.t,mw);x.font=`400 ${bs}px Literata`;const bl=$("#cEx").checked?wrapT(x,it.b,mw*.94):[];
+  const blockH=W*.03+tl.length*ts*1.2+(bl.length?bl.length*bs*1.5+bs:0)+bs*2.6;let y=Math.max(pad*1.4+W*.11,(H2-blockH)/2);
+  x.fillStyle=C.acc;x.font=`600 ${Math.round(W*.02)}px 'IBM Plex Sans Condensed'`;x.fillText(it.k.toUpperCase(),W/2,y);y+=W*.03+ts*.6;
+  x.fillStyle=C.ink;x.font=`600 ${ts}px Literata`;tl.forEach(l=>{x.fillText(l,W/2,y);y+=ts*1.2});
+  if(bl.length){y+=bs*.3;x.fillStyle=C.sub;x.font=`400 ${bs}px Literata`;bl.forEach(l=>{x.fillText(l,W/2,y);y+=bs*1.5})}
+  y+=bs*.7;x.font=`600 ${bs}px 'IBM Plex Sans Condensed'`;const rw=x.measureText(it.r).width+bs*1.6;x.fillStyle=C.acc;x.globalAlpha=.15;x.beginPath();(x.roundRect?x.roundRect(W/2-rw/2,y-bs*1.15,rw,bs*1.75,bs*.45):x.rect(W/2-rw/2,y-bs*1.15,rw,bs*1.75));x.fill();x.globalAlpha=1;x.fillText(it.r,W/2,y);
+  x.fillStyle=C.sub;x.font=`400 ${Math.round(W*.019)}px 'IBM Plex Sans Condensed'`;x.fillText(it.u+"  ·  Share it, it is sadaqah",W/2,H2-pad*.85);
+}
+["cSrc","cSize","cTheme","cEx"].forEach(id=>$("#"+id).onchange=drawCard);
+$("#cToday").onclick=()=>{$("#cSrc").value="q"+current.n;drawCard()};
+$("#cDl").onclick=()=>$("#cv").toBlob(b=>download(`daddy-reminder-${$("#cSrc").value}.png`,b),"image/png");
+$("#cShare").onclick=()=>$("#cv").toBlob(async b=>{const f=new File([b],"daddy-reminder.png",{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:"El Haji Musa Daddy Reminders"})}catch(e){}}else{download("daddy-reminder.png",b);toast("Sharing isn't supported here, so the image was downloaded")}},"image/png");
+
+/* ============ PART 12 · JOURNAL ============ */
+$("#jnSel").innerHTML=Q.map(i=>`<option value="q${i.n}">#${i.n} ${esc(i.t)}</option>`).join("");
+function renderJournal(){const it=Q[+$("#jnSel").value.slice(1)-1];$("#jnPrompt").innerHTML=`<b>${esc(SN(sOf(it.r)))} ${it.r}:</b> ${esc(it.e)}`;
+  let l=store.get("journal",[]);if($("#jnFilter").value==="sel")l=l.filter(e=>e.n===it.n);
+  $("#jnList").innerHTML=l.length?l.map(e=>`<div class="entry"><div class="em"><span><b>#${e.n} ${esc(Q[e.n-1].t)}</b> · ${fmtDate(e.d)}</span><button class="btn sm" data-del="${e.id}">Delete</button></div><p>${esc(e.text)}</p></div>`).join(""):`<p class="small mut">No entries yet.</p>`}
+$("#jnSel").onchange=renderJournal;$("#jnFilter").onchange=renderJournal;
+$("#jnSave").onclick=()=>{const text=$("#jnText").value.trim();if(!text)return toast("Write something first");const l=store.get("journal",[]);l.unshift({id:Date.now(),n:+$("#jnSel").value.slice(1),d:todayKey,text});store.set("journal",l);$("#jnText").value="";toast("Reflection saved");renderJournal();renderProgress()};
+$("#jnList").onclick=e=>{const b=e.target.closest("[data-del]");if(!b||!confirm("Delete this entry?"))return;store.set("journal",store.get("journal",[]).filter(x=>x.id!=b.dataset.del));renderJournal();renderProgress()};
+$("#jnExport").onclick=()=>{const l=store.get("journal",[]);if(!l.length)return toast("No entries yet");download("my-reflections.txt","El Haji Musa “Daddy” Reminders: my reflections\n\n"+l.map(e=>`${fmtDate(e.d)} | #${e.n} ${Q[e.n-1].t} (Qur'an ${Q[e.n-1].r})\n${e.text}\n`).join("\n"),"text/plain")};
+
+/* ============ PART 13 · PROGRESS ============ */
+function renderProgress(){
+  const j=store.get("journey",null),qz=store.get("quiz",[]),tas=store.get("tasbih",{}),jn=store.get("journal",[]),t=tDone();
+  const jd=j?Math.min(100,Math.floor((new Date(todayKey)-new Date(j.start))/864e5)+1):0;
+  $("#kpis").innerHTML=[[done.size+"/100","practising"],[saved.size,"saved"],[t.size+"/"+D.length,"adab today"],[streak(),"day streak"],[j?"Day "+jd:"—",j?j.done.length+" journey days done":"journey not started"],[qz.length?Math.max(...qz.map(x=>x.s))+"/10":"—","best quiz"],[(tas[todayKey]||0).toLocaleString(),"dhikr today"],[jn.length,"reflections"]]
+    .map(([b,s])=>`<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+  $("#pgCat").innerHTML=Object.keys(CATS).map(c=>{const a=Q.filter(i=>i.c===c),d=a.filter(i=>done.has(i.n)).length;return `<div class="hb" data-tip="<b>${CATS[c]}</b><br>${d} of ${a.length} practising"><span>${CATS[c]}</span><div class="t"><i style="width:${d/a.length*100}%"></i></div><span class="v">${d}/${a.length}</span></div>`}).join("");
+  const last=qz.slice(-12);
+  $("#pgQuiz").innerHTML=last.length?`<div class="vbars">${last.map(q=>`<i style="height:${Math.max(2,q.s*10)}%" data-tip="<b>${q.s}/10</b><br>${fmtDate(q.d)}<br>${q.t==="ref"?"Find the verse":"Name the instruction"}"></i>`).join("")}</div><div class="vlab">${last.map((q,i)=>`<span>${i+1}</span>`).join("")}</div>`:`<p class="small mut">No quizzes yet. <a href="#practice-sect" style="color:var(--accent)">Take one →</a></p>`;
+}
+$("#bkExport").onclick=()=>{const o={};try{for(let i=0;i<localStorage.length;i++){const k=localStorage.key(i);if(k.startsWith("dmr_"))o[k]=localStorage.getItem(k)}}catch(e){}download(`daddy-reminders-backup-${todayKey}.json`,JSON.stringify({app:"daddy-reminders",v:3,data:o},null,1),"application/json")};
+$("#bkImport").onchange=e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{try{const j=JSON.parse(r.result);if(j.app!=="daddy-reminders")throw 0;if(!confirm("Replace the data on this device with this backup?"))return;Object.entries(j.data).forEach(([k,v])=>k.startsWith("dmr_")&&localStorage.setItem(k,v));location.reload()}catch(_){toast("That file isn't a valid backup")}};r.readAsText(f)};
+$("#resetMarks").onclick=()=>{if(!confirm("Clear your Practising and Saved marks?"))return;done.clear();saved.clear();setDone();setSaved();refreshAll()};
+
+/* ============ init ============ */
+function refreshAll(){renderToday();renderFilters();renderList();renderProgress();if(pMode==="flash")renderFlash()}
+renderToday();renderMap();renderContrast();renderThemes();renderFilters();renderList();renderDaily();renderJourney();renderPractice();renderTasbih();renderJournal();renderProgress();drawCard();
+if(location.hash){const el=document.getElementById(location.hash.slice(1));el&&setTimeout(()=>el.scrollIntoView(),60)}
+</script>
+</body>
+</html>
