@@ -20,17 +20,19 @@ Blue marks Meccan surahs and gold marks Medinan ones throughout, the same as in 
 
 ## View it
 
-Publish with GitHub Pages:
+**Live site:** https://agentic-rx.github.io/daddy-reminders/
+
+To publish your own copy with GitHub Pages:
 
 ```bash
 cd daddy-reminders
 git init && git add . && git commit -m "El Haji Musa Daddy Reminders"
 git branch -M main
-git remote add origin https://github.com/ihinds/daddy-reminders.git
+git remote add origin https://github.com/Agentic-Rx/daddy-reminders.git
 git push -u origin main
 ```
 
-Then go to **Settings → Pages → Deploy from a branch → `main` / root**. The site will be live at `https://ihinds.github.io/daddy-reminders/`.
+Then go to **Settings → Pages → Deploy from a branch → `main` / root**. The site will be live at `https://agentic-rx.github.io/daddy-reminders/`.
 
 ## Sources
 
